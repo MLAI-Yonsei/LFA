@@ -48,7 +48,7 @@ imagenet/
 
 ### Caltech101
 - Create a folder named `caltech-101/` under `$DATA`.
-- Download `101_ObjectCategories.tar.gz` from http://www.vision.caltech.edu/Image_Datasets/Caltech101/101_ObjectCategories.tar.gz and extract the file under `$DATA/caltech-101`.
+- Download `caltech-101.zip` from https://data.caltech.edu/records/mzrjq-6wc02/files/caltech-101.zip?download=1 and extract the file. The extracted folder might be named `caltech-101`, if so, rename it to `101_ObjectCategories` and place it under `$DATA/caltech-101`.
 - Download `split_zhou_Caltech101.json` from this [link](https://drive.google.com/file/d/1hyarUivQE36mY6jSomru6Fjd-JzwcCzN/view?usp=sharing) and put it under `$DATA/caltech-101`. 
 
 The directory structure should look like
@@ -74,10 +74,7 @@ oxford_pets/
 
 ### StanfordCars
 - Create a folder named `stanford_cars/` under `$DATA`.
-- Download the train images http://ai.stanford.edu/~jkrause/car196/cars_train.tgz.
-- Download the test images http://ai.stanford.edu/~jkrause/car196/cars_test.tgz.
-- Download the train labels https://ai.stanford.edu/~jkrause/cars/car_devkit.tgz.
-- Download the test labels http://ai.stanford.edu/~jkrause/car196/cars_test_annos_withlabels.mat.
+- Download the individual dataset files (`cars_train.tgz`, `cars_test.tgz`, etc.) using the links provided in this [GitHub Issue comment](https://github.com/pytorch/vision/issues/7545#issuecomment-1631441616).
 - Download `split_zhou_StanfordCars.json` from this [link](https://drive.google.com/file/d/1ObCFbaAgVu0I-k_Au-gIUcefirdAuizT/view?usp=sharing).
 
 The directory structure should look like
@@ -133,9 +130,8 @@ fgvc_aircraft/
 
 ### SUN397
 - Create a folder named  `sun397/` under `$DATA`.
-- Download the images http://vision.princeton.edu/projects/2010/SUN/SUN397.tar.gz.
-- Download the partitions https://vision.princeton.edu/projects/2010/SUN/download/Partitions.zip.
-- Extract these files under `$DATA/sun397/`.
+- Download the dataset from this [torrent link](https://hyper.ai/en/datasets/5367) (`SUN397.tar.gz`). 또는 다음 [링크](https://docs.pytorch.org/vision/main/generated/torchvision.datasets.SUN397.html)의 토치비전 클래스 참고.
+- Extract the `SUN397.tar.gz` file and place the `SUN397` directory under `$DATA/sun397/`.
 - Download `split_zhou_SUN397.json` from this [link](https://drive.google.com/file/d/1y2RD81BYuiyvebdN-JymPfyWYcd8_MUq/view?usp=sharing).
 
 The directory structure should look like
