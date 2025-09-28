@@ -12,7 +12,6 @@ from dassl.utils import load_pretrained_weights, load_checkpoint, Registry, chec
 from dassl.optim import build_optimizer, build_lr_scheduler
 
 from clip import clip
-from clip.model import LayerNorm
 from clip.simple_tokenizer import SimpleTokenizer as _Tokenizer
 from trainers.imagenet_templates import IMAGENET_TEMPLATES, IMAGENET_TEMPLATES_SELECT
 
@@ -78,12 +77,14 @@ def load_pretrained_model(cfg, model_name):
     avai_trainers = TRAINER_REGISTRY.registered_names()
     check_availability(model_name, avai_trainers)
     model = TRAINER_REGISTRY.get(model_name)(cfg)
-    _dataset = CUSTOM_DATASETS[cfg.DATASET.NAME]
-    model.load_model(
-        f"/path/to/output_dir/{CUSTOM_DATASETS[cfg.DATASET.NAME]}/CLIP_Adapter/mom_lr35e-3_B4_ep40_16shots/seed1",
-        epoch=40) # NOTE!!!
-    # print(model, model.model)
-    # model.load_model(cfg.MODEL_DIR, epoch=cfg.LOAD_EPOCH)
+    
+    # Load model directly from the specified path in the config
+    model_path = cfg.TRAINER.LFA.PRETRAINED_MODEL_PATH
+    if not model_path:
+        raise ValueError("Pre-trained model path is not specified in the config.")
+        
+    model.load_model(model_path, epoch=40)
+
     print('='*20+"Loaded Model!")
     return model.model
     
@@ -252,7 +253,7 @@ class CustomCLIP(nn.Module):
         self.text_features = torch.stack(self.text_features)   # n_class, 12, n_prompt, 512
                 
         # self.beta = nn.Parameter(torch.rand(1))
-        self.beta = 0.9
+        self.beta = self.cfg.TRAINER.LFA.BETA
         
         print("="*50)
         print('Set self.clip_model.parameters.reguires_grad = False!')
@@ -276,7 +277,7 @@ class CustomCLIP(nn.Module):
         x = self.dropout(x)
         image_features, image_Q = self.image_encoder.self_attention(x)  # batch_size, 512
 
-        ratio = 0.2
+        ratio = self.cfg.TRAINER.LFA.RATIO
         x = self.adapter(image_features.type(torch.float32))
         image_features = ratio * x + (1 - ratio) * image_features
         
@@ -342,8 +343,6 @@ class LFAonCLIP_Adapter(TrainerX):
         print("Building custom CLIP")
         self.model = CustomCLIP(cfg, classnames, clip_model, pretrained_model)
 
-        if cfg.MODEL.INIT_WEIGHTS:
-            load_pretrained_weights(self.model.prompt_learner, cfg.MODEL.INIT_WEIGHTS)
         self.model.to(self.device)
         self.model = self.model.float()
         

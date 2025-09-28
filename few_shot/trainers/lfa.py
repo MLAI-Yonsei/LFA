@@ -12,7 +12,6 @@ from dassl.utils import load_pretrained_weights, load_checkpoint
 from dassl.optim import build_optimizer, build_lr_scheduler
 
 from clip import clip
-from clip.model import LayerNorm
 from clip.simple_tokenizer import SimpleTokenizer as _Tokenizer
 from trainers.imagenet_templates import IMAGENET_TEMPLATES, IMAGENET_TEMPLATES_SELECT
 
@@ -224,8 +223,18 @@ class CustomCLIP(nn.Module):
                 self.text_features.append(text_features)
         self.text_features = torch.stack(self.text_features)   # n_class, 12, n_prompt, 512
         
+        # Pre-compute text features for self-attention, as they are static
+        with torch.no_grad():
+            text_features_self_list = []
+            for t in self.text_features:
+                t = t.type(torch.float32).to(self.device)
+                text_features_self_list.append(self.text_encoder.self_attention(t))
+            self.text_features_self = torch.stack(text_features_self_list) # n_class, n_prompt, 512
+            self.text_features_self = self.text_features_self.mean(1) # n_class, 512
+            self.text_features_self = self.text_features_self / self.text_features_self.norm(dim=-1, keepdim=True)
+
         # self.beta = nn.Parameter(torch.rand(1))
-        self.beta = 0.9
+        self.beta = self.cfg.TRAINER.LFA.BETA
 
         print("="*50)
         for name, p in self.named_parameters():
@@ -242,7 +251,6 @@ class CustomCLIP(nn.Module):
         
         # encoder_text
         text_features_cross = []
-        text_features_self = []
         for t in self.text_features:                            # n_class, 12, n_prompt, 512
             t = t.type(torch.float32).to(self.device)
             t = self.dropout(t)
@@ -253,19 +261,11 @@ class CustomCLIP(nn.Module):
                     image_Q.type(torch.float32).to(self.device)
                 )                                               # batch_size, n_prompt, 512
             )
-            # encoder_text : self-attention
-            text_features_self.append(
-                self.text_encoder.self_attention(t)             # n_prompt, 512
-            )
 
         # encoder_text : cross-attention
         text_features_cross = torch.stack(text_features_cross).mean(2)      # n_class, batch_size, 512
         text_features_cross = text_features_cross / text_features_cross.norm(dim=-1, keepdim=True)
         text_features_cross = text_features_cross.permute(1, 2, 0)          # batch_size, 512, n_class
-
-        # encoder_text : self-attention
-        text_features_self = torch.stack(text_features_self).mean(1)      # n_class, 512
-        text_features_self = text_features_self / text_features_self.norm(dim=-1, keepdim=True)
 
         image_features = image_features / image_features.norm(dim=-1, keepdim=True)
 
@@ -275,7 +275,7 @@ class CustomCLIP(nn.Module):
         logits_cross = logit_scale * torch.einsum('ab,abc->ac', image_features, text_features_cross)
         
         # self-attention
-        logits_self = logit_scale * image_features @ text_features_self.t()
+        logits_self = logit_scale * image_features @ self.text_features_self.t()
         
         logits = self.beta*logits_cross + (1-self.beta)*logits_self
         
@@ -299,8 +299,6 @@ class LFA(TrainerX):
         print("Building custom CLIP")
         self.model = CustomCLIP(cfg, classnames, clip_model)
 
-        if cfg.MODEL.INIT_WEIGHTS:
-            load_pretrained_weights(self.model.prompt_learner, cfg.MODEL.INIT_WEIGHTS)
         self.model.to(self.device)
         self.model = self.model.float()
         
@@ -366,13 +364,6 @@ class LFA(TrainerX):
             checkpoint = load_checkpoint(model_path)
             state_dict = checkpoint["state_dict"]
             epoch = checkpoint["epoch"]
-
-            # Ignore fixed token vectors
-            if "token_prefix" in state_dict:
-                del state_dict["token_prefix"]
-
-            if "token_suffix" in state_dict:
-                del state_dict["token_suffix"]
 
             print("Loading weights to {} " 'from "{}" (epoch = {})'.format(name, model_path, epoch))
             # set strict=False

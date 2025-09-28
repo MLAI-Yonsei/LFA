@@ -12,7 +12,6 @@ from dassl.utils import load_pretrained_weights, load_checkpoint, Registry, chec
 from dassl.optim import build_optimizer, build_lr_scheduler
 
 from clip import clip
-from clip.model import LayerNorm
 from clip.simple_tokenizer import SimpleTokenizer as _Tokenizer
 from trainers.imagenet_templates import IMAGENET_TEMPLATES, IMAGENET_TEMPLATES_SELECT
 
@@ -60,17 +59,14 @@ def load_pretrained_model(cfg, model_name):
     avai_trainers = TRAINER_REGISTRY.registered_names()
     check_availability(model_name, avai_trainers)
     model = TRAINER_REGISTRY.get(model_name)(cfg)
-    _dataset = CUSTOM_DATASETS[cfg.DATASET.NAME]
-    if 'imagenet' in _dataset:
-        model.load_model(
-            f"/path/to/output_dir/imagenet/CoOp/vit_b16_16shots/nctx16_cscFalse_ctpend/seed1",
-            epoch=200) # NOTE!!!
-    else:
-        model.load_model(
-            f"/path/to/output_dir/{_dataset}/CoOp/vit_b16_16shots/nctx16_cscFalse_ctpend/seed1",
-            epoch=200) # NOTE!!!
-    # print(model, model.model)
-    # model.load_model(cfg.MODEL_DIR, epoch=cfg.LOAD_EPOCH)
+    
+    # Load model directly from the specified path in the config
+    model_path = cfg.TRAINER.LFA.PRETRAINED_MODEL_PATH
+    if not model_path:
+        raise ValueError("Pre-trained model path is not specified in the config.")
+        
+    model.load_model(model_path, epoch=200)
+    
     print('='*20+"Loaded Model!")
     return model.model
     
@@ -209,12 +205,6 @@ class CustomCLIP(nn.Module):
         self.device = "cuda" if torch.cuda.is_available() else "cpu"
 
         dataset = cfg.DATASET.NAME
-
-        # if dataset == "ImageNet":
-        #     TEMPLATES = IMAGENET_TEMPLATES_SELECT
-        # else:
-        #     TEMPLATES = []
-        # TEMPLATES += [CUSTOM_TEMPLATES[dataset]]
         
         TEXT_WIDTH = 512
         IMAGE_WIDTH = 768
@@ -228,7 +218,7 @@ class CustomCLIP(nn.Module):
         self.dropout = nn.Dropout(p=0.2)
                 
         # self.beta = nn.Parameter(torch.rand(1))
-        self.beta = 0.9
+        self.beta = self.cfg.TRAINER.LFA.BETA
         
         print("="*50)
         print('Set self.clip_model.parameters.reguires_grad = False!')
@@ -305,8 +295,6 @@ class LFAonCoOp(TrainerX):
         print("Building custom CLIP")
         self.model = CustomCLIP(cfg, classnames, clip_model, pretrained_model)
 
-        if cfg.MODEL.INIT_WEIGHTS:
-            load_pretrained_weights(self.model.prompt_learner, cfg.MODEL.INIT_WEIGHTS)
         self.model.to(self.device)
         self.model = self.model.float()
         
@@ -372,13 +360,6 @@ class LFAonCoOp(TrainerX):
             checkpoint = load_checkpoint(model_path)
             state_dict = checkpoint["state_dict"]
             epoch = checkpoint["epoch"]
-            
-            # Ignore fixed token vectors
-            if "prompt_learner.token_prefix" in state_dict:
-                del state_dict["prompt_learner.token_prefix"]
-
-            if "prompt_learner.token_suffix" in state_dict:
-                del state_dict["prompt_learner.token_suffix"]
 
             print("Loading weights to {} " 'from "{}" (epoch = {})'.format(name, model_path, epoch))
             # set strict=False

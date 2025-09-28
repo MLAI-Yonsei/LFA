@@ -36,37 +36,37 @@ The best scores are bolded, and the second-best scores are underlined. CLIP + LF
 ---
 # Usage
 
-## Installation
+## 설치
 
-### Python libraries
-- install pytorch library ([pytorch page link](https://pytorch.org/))
-- install requirements
+### 파이썬 라이브러리
+- PyTorch 라이브러리를 설치합니다. ([pytorch.org](https://pytorch.org/))
+- 아래 명령어로 나머지 의존성을 설치합니다.
 ```sh
-pip install -r requiremnets.txt
+pip install -r requirements.txt
 ```
 
-## Data preparation
+## 데이터 준비
 
-### Domainbed benchmark datasets for Domain Generalization(DG) tasks
-> 💡 This paragraph for has been borrowed directly from [DPLCLIP's](https://github.com/shogi880/DPLCLIP/blob/master/README.md) official repository.
+### Domain Generalization (DG) 태스크를 위한 DomainBed 벤치마크 데이터셋
+> 💡 이 내용은 [DPLCLIP](https://github.com/shogi880/DPLCLIP/blob/master/README.md) 공식 레포지토리에서 가져왔습니다.
 
 ```sh
-python -m domainbed.scripts.download --data_dir=/my/datasets/path --dataset pacs
+python -m domainbed.scripts.download --data_dir /path/to/your/datasets --dataset pacs
 ```
-Note: change `--dataset pacs` for downloading other datasets (e.g., `vlcs`, `office_home`, `terra_incognita`). 
+참고: 다른 데이터셋(예: `vlcs`, `office_home`, `terra_incognita`)을 다운로드하려면 `--dataset pacs` 부분을 변경하십시오.
 
-### 11 datasets for Few-shot tasks
-> 💡 This paragraph for has been borrowed directly from [CoOp's](https://github.com/KaiyangZhou/CoOp/blob/main/DATASETS.md) official repository.
+### Few-shot 태스크를 위한 11개 데이터셋
+> 💡 이 내용은 [CoOp](https://github.com/KaiyangZhou/CoOp/blob/main/DATASETS.md) 공식 레포지토리에서 가져왔습니다.
 
-Please follow the instructions at [DATASETS.md](docs/DATASETS.md) to prepare all datasets.
+[docs/DATASETS.md](docs/DATASETS.md) 파일의 안내에 따라 모든 데이터셋을 준비해 주십시오.
 
-## Training and Evaluation
+## 학습 및 평가
 
-### Domain Generalization(DG)
-Please follow the instructions at [README.md](domain_generalization/readme.md) for training or evaluation.
+### Domain Generalization (DG)
+자세한 학습 및 평가 방법은 [domain_generalization/readme.md](domain_generalization/readme.md) 파일을 참고해 주십시오.
 
-### Few-shot 
-Please follow the instructions at [README.md](few_shot/readme.md) for training or evaluation.
+### Few-shot Learning
+자세한 학습 및 평가 방법은 [few_shot/readme.md](few_shot/readme.md) 파일을 참고해 주십시오.
 
 ---
 # Acknowledgement

@@ -100,9 +100,8 @@ class LinearProbingCLIP(TrainerX):
         logit_scale = self.clip_model.logit_scale.exp()
         
         image_features = self.dropout(image_features)
-        text_features = self.dropout(self.text_features)
         
-        logits = logit_scale * image_features @ text_features.t()
+        logits = logit_scale * image_features @ self.text_features.t()
 
         loss = F.cross_entropy(logits, label)
         self.model_backward_and_update(loss)
@@ -164,45 +163,3 @@ class LinearProbingCLIP(TrainerX):
             print("Loading weights to {} " 'from "{}" (epoch = {})'.format(name, model_path, epoch))
             # set strict=False
             self._models[name].load_state_dict(state_dict, strict=False)
-
-
-@TRAINER_REGISTRY.register()
-class LinearProbingCLIP2(LinearProbingCLIP):
-    # NOTE: not implemented
-    pass
-
-    """Prompt ensembling."""
-
-    # templates = IMAGENET_TEMPLATES
-    # templates = IMAGENET_TEMPLATES_SELECT
-
-    # def build_model(self):
-    #     cfg = self.cfg
-    #     classnames = self.dm.dataset.classnames
-
-    #     print(f"Loading CLIP (backbone: {cfg.MODEL.BACKBONE.NAME})")
-    #     clip_model = load_clip_to_cpu(cfg)
-    #     clip_model.to(self.device)
-
-    #     for params in clip_model.parameters():
-    #         params.requires_grad_(False)
-
-    #     # add custom-made prompt
-    #     if cfg.DATASET.NAME != "ImageNet":
-    #         self.templates += [CUSTOM_TEMPLATES[cfg.DATASET.NAME]]
-
-    #     num_temp = len(self.templates)
-    #     print(f"Prompt ensembling (n={num_temp})")
-
-    #     mean_text_features = 0
-    #     for i, temp in enumerate(self.templates):
-    #         prompts = [temp.format(c.replace("_", " ")) for c in classnames]
-    #         prompts = torch.cat([clip.tokenize(p) for p in prompts]).to(self.device)
-    #         text_features = clip_model.encode_text(prompts)
-    #         text_features = text_features / text_features.norm(dim=-1, keepdim=True)
-    #         mean_text_features = mean_text_features + text_features
-    #     mean_text_features = mean_text_features / num_temp
-    #     mean_text_features = mean_text_features / mean_text_features.norm(dim=-1, keepdim=True)
-
-    #     self.text_features = mean_text_features
-    #     self.clip_model = clip_model

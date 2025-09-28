@@ -2,9 +2,9 @@
 
 #cd ../..
 
-# custom config
-DATA=/path/to/dataset
-TRAINER=LinearProbingCLIP
+# User-specific paths
+DATA_DIR=/path/to/datasets
+OUTPUT_DIR=/path/to/output_dir
 
 DATASET=$1
 SEED=$2
@@ -12,16 +12,20 @@ SHOTS=$3
 CUDA_VISIBLE_DEVICES=$4
 BATCH=$5
 EP=$6
+OPTIM=$7
+LR=$8
 
-CFG=mom_lr2e-3_B${BATCH}_ep${EP} #mom_lr2e-3_B256_ep40  # rn50, rn101, vit_b32 or vit_b16
-
-DIR=/path/to/output_dir/${DATASET}/${TRAINER}/${CFG}_${SHOTS}shots/seed${SEED}
+# custom config
+TRAINER=LinearProbingCLIP
+CFG=${OPTIM}_lr${LR}_B${BATCH}_ep${EP}
+DATA=${DATA_DIR}
+DIR=${OUTPUT_DIR}/${DATASET}/${TRAINER}/${CFG}_${SHOTS}shots/seed${SEED}
 
 CUDA_VISIBLE_DEVICES=${CUDA_VISIBLE_DEVICES} python train.py \
 --root ${DATA} \
 --seed ${SEED} \
 --trainer ${TRAINER} \
 --dataset-config-file configs/datasets/${DATASET}.yaml \
---config-file configs/trainers/LFA/${CFG}.yaml \
+--config-file configs/trainers/LPCLIP/${CFG}.yaml \
 --output-dir ${DIR} \
 DATASET.NUM_SHOTS ${SHOTS}

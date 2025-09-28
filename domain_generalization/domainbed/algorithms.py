@@ -181,11 +181,13 @@ class CLIP_LFA(nn.Module):
         self.softmax_cross = nn.Softmax(dim=2)
         self.softmax_self = nn.Softmax(dim=1)
 
-        # Preload Text Features
+        # Preload Text Features and pre-compute self-attention features
         with torch.no_grad():
             classnames = [name.replace("_", " ") for name in hparams["class_names"]]
             tokenized_text = clip.tokenize([f"a photo of a {ppt}" for ppt in classnames]).to(self.device)
             self.text_features = self.encode_text(tokenized_text)
+            self.text_features_self = self.text_self_attention(self.text_features)
+            self.text_features_self = self.text_features_self / self.text_features_self.norm(dim=-1, keepdim=True)
 
         print("=" * 50)
         for name, p in self.named_parameters():
@@ -309,13 +311,10 @@ class CLIP_LFA(nn.Module):
         ]
         text_features_cross = [
             text_features_cross[i] / text_features_cross[i].norm(dim=-1, keepdim=True)
-            for i in range(3)
+            for i in range(len(text_features_cross))
         ]
         # text : self-attention     # 7, 512
-        text_features_self = self.text_self_attention(text_layer_features)
-        text_features_self = text_features_self / text_features_self.norm(
-            dim=-1, keepdim=True
-        )
+        text_features_self = self.text_features_self
 
         # image features : self-attention    # 3*[32, 512]
         image_features = [
@@ -331,16 +330,16 @@ class CLIP_LFA(nn.Module):
             * torch.einsum(
                 "ab,abc->ac", image_features[i], text_features_cross[i].permute(0, 2, 1)
             )
-            for i in range(3)
+            for i in range(len(image_features))
         ]
         # self-attention
         logits_self = [
-            logit_scale * image_features[i] @ text_features_self.t() for i in range(3)
+            logit_scale * image_features[i] @ text_features_self.t() for i in range(len(image_features))
         ]
 
         logits = [
             self.beta * logits_cross[i] + (1 - self.beta) * logits_self[i]
-            for i in range(3)
+            for i in range(len(image_features))
         ]
 
         logits = torch.cat(logits)
@@ -377,10 +376,7 @@ class CLIP_LFA(nn.Module):
             dim=-1, keepdim=True
         )
         # encoder_text : self-attention
-        text_features_self = self.text_self_attention(text_layer_features)
-        text_features_self = text_features_self / text_features_self.norm(
-            dim=-1, keepdim=True
-        )
+        text_features_self = self.text_features_self
 
         logit_scale = self.logit_scale.exp()
 
@@ -623,6 +619,7 @@ class CLIP_QLoRA_LFA(nn.Module):
             ).to(self.device)
             self.tokenized_text = tokenized_text
             self.text_features = None
+            self.text_features_self = None
             
         print("=" * 50)
         for name, p in self.named_parameters():
@@ -721,9 +718,11 @@ class CLIP_QLoRA_LFA(nn.Module):
         self.clip_model(**inputs)   # forward pass, hook will save features here.
         
         if self.text_features is None:
-            self.text_features = text_features = self.encode_text()
-        else:
-            text_features = self.text_features
+            self.text_features = self.encode_text()
+            self.text_features_self = self.text_self_attention(self.text_features)
+            self.text_features_self = self.text_features_self / self.text_features_self.norm(dim=-1, keepdim=True)
+
+        text_features = self.text_features
         
         xs = self.encode_image()
         image_features, image_Q = self.image_self_attention(xs)
@@ -736,10 +735,7 @@ class CLIP_QLoRA_LFA(nn.Module):
         )
         text_features_cross = text_features_cross / text_features_cross.norm(dim=-1, keepdim=True)
         # text : self-attention
-        text_features_self = self.text_self_attention(text_layer_features)
-        text_features_self = text_features_self / text_features_self.norm(
-            dim=-1, keepdim=True
-        )
+        text_features_self = self.text_features_self
 
         # image features : self-attention
         image_features = image_features.type(torch.float32)
@@ -783,9 +779,11 @@ class CLIP_QLoRA_LFA(nn.Module):
         self.clip_model(**inputs)
         
         if self.text_features is None:
-            self.text_features = text_features = self.encode_text()
-        else:
-            text_features = self.text_features
+            self.text_features = self.encode_text()
+            self.text_features_self = self.text_self_attention(self.text_features)
+            self.text_features_self = self.text_features_self / self.text_features_self.norm(dim=-1, keepdim=True)
+
+        text_features = self.text_features
         
         x = self.encode_image()
         image_features, image_Q = self.image_self_attention(x)
@@ -797,10 +795,8 @@ class CLIP_QLoRA_LFA(nn.Module):
             text_layer_features, image_Q.type(torch.float32).to(self.device)
         )
         text_features_cross = text_features_cross / text_features_cross.norm(dim=-1, keepdim=True)
-        text_features_self = self.text_self_attention(text_layer_features)
-        text_features_self = text_features_self / text_features_self.norm(
-            dim=-1, keepdim=True
-        )
+        # text : self-attention
+        text_features_self = self.text_features_self
 
         logit_scale = self.logit_scale.exp()
         logits_cross = logit_scale*torch.einsum(

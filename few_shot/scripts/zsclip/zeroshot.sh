@@ -18,6 +18,5 @@ python train.py \
 --seed ${SEED} \
 --trainer ${TRAINER} \
 --dataset-config-file configs/datasets/${DATASET}.yaml \
---config-file configs/trainers/CoOp/${CFG}.yaml \
 --output-dir ${DIR} \
 --eval-only

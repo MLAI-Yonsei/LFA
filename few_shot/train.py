@@ -122,16 +122,10 @@ def extend_cfg(cfg):
 
     # Config for LFA
     cfg.TRAINER.LFA = CN()
-    cfg.TRAINER.LFA.CTX_INIT = "a photo of a"  # initialization words
     cfg.TRAINER.LFA.PREC = "fp16"  # fp16, fp32, amp
-        
-    cfg.TRAINER.LFAonCLIP_Adapter = CN()
-    cfg.TRAINER.LFAonCLIP_Adapter.CTX_INIT = "a photo of a"  # initialization words
-    cfg.TRAINER.LFAonCLIP_Adapter.PREC = "fp16"  # fp16, fp32, amp
-    
-    cfg.TRAINER.LFAonMaPLe = CN()
-    cfg.TRAINER.LFAonMaPLe.CTX_INIT = "a photo of a"  # initialization words
-    cfg.TRAINER.LFAonMaPLe.PREC = "fp16"  # fp16, fp32, amp
+    cfg.TRAINER.LFA.BETA = 0.9  # beta hyperparameter for LFA
+    cfg.TRAINER.LFA.RATIO = 0.2 # ratio hyperparameter for LFAonCLIP_Adapter
+    cfg.TRAINER.LFA.PRETRAINED_MODEL_PATH = "" # full path to pre-trained model
 
     cfg.DATASET.SUBSAMPLE_CLASSES = "all"  # all, base or new
 
