@@ -1,0 +1,14 @@
+{
+  "head_byte_identical": true,
+  "support_draws_exactly_reproduced": 100,
+  "plain_sim_ridge_W_bitwise_equal": true,
+  "plain_sim_accuracy": 69.14893617021278,
+  "full_historical_predictions_replayed": 256,
+  "last_historical_predictions_replayed": 256,
+  "interrupted_resume_weights_and_predictions_bitwise_equal": true,
+  "native_text_and_image_features_bitwise_equal": true,
+  "source_cache_text_and_projections_bitwise_equal": true,
+  "full_dtd_test_predictions_replayed_without_mismatch": 3384,
+  "end_to_end_image_cache_baseline_text_last_training_and_refit_smoke_test": "passed, 44 real images, 2 epochs; functional validation only",
+  "unit_tests_passed": 5
+}

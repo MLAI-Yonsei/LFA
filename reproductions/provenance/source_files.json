@@ -1,0 +1,2012 @@
+[
+  {
+    "path": "reproductions/third_party/ProLIP/DATASET.md",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/DATASET.md",
+    "original_sha256": "a459f3b579bda7b94eca29a8f1bdcf26aaafc8c965cc737517891addbf589301",
+    "packaged_sha256": "a459f3b579bda7b94eca29a8f1bdcf26aaafc8c965cc737517891addbf589301"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/README.md",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/README.md",
+    "original_sha256": "4e214cf5ccf338acbc650e16b29ba2357133d0bef6c6cc4e2e05537c123b4905",
+    "packaged_sha256": "4e214cf5ccf338acbc650e16b29ba2357133d0bef6c6cc4e2e05537c123b4905"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/clip/__init__.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/clip/__init__.py",
+    "original_sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+    "packaged_sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/clip/bpe_simple_vocab_16e6.txt.gz",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/clip/bpe_simple_vocab_16e6.txt.gz",
+    "original_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+    "packaged_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/clip/clip.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/clip/clip.py",
+    "original_sha256": "30b8813d9223ca0cbd94d6cb6b056809b6686a09309772f19eb796ebb3844639",
+    "packaged_sha256": "30b8813d9223ca0cbd94d6cb6b056809b6686a09309772f19eb796ebb3844639"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/clip/model.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/clip/model.py",
+    "original_sha256": "e9a430fcc476f3bcc22cabf58d3fd318d95a6c5f4b4707d2efb13a9bca396265",
+    "packaged_sha256": "e9a430fcc476f3bcc22cabf58d3fd318d95a6c5f4b4707d2efb13a9bca396265"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/clip/simple_tokenizer.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/clip/simple_tokenizer.py",
+    "original_sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+    "packaged_sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/base.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/base.yaml",
+    "original_sha256": "b7483b520b90bbf527fe940b5e668f277ab612530a5769ca6a01212c5d01c30e",
+    "packaged_sha256": "b7483b520b90bbf527fe940b5e668f277ab612530a5769ca6a01212c5d01c30e"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/caltech101.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/caltech101.yaml",
+    "original_sha256": "16fec3205aa81dfb5921e5e2fa69e10441a290752dc8f05886be40f713c7e14b",
+    "packaged_sha256": "16fec3205aa81dfb5921e5e2fa69e10441a290752dc8f05886be40f713c7e14b"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/dtd.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/dtd.yaml",
+    "original_sha256": "9461d39c88ed459ccc07d1bfb96b5e4931d5e82e1cd709e4870b8d90cb545e79",
+    "packaged_sha256": "9461d39c88ed459ccc07d1bfb96b5e4931d5e82e1cd709e4870b8d90cb545e79"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/eurosat.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/eurosat.yaml",
+    "original_sha256": "febe38131e4dca2411745182c2f7bb32eaae413b13e572bf6b5f8b65293fbb08",
+    "packaged_sha256": "febe38131e4dca2411745182c2f7bb32eaae413b13e572bf6b5f8b65293fbb08"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-2_alpha_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-2_alpha_0.yaml",
+    "original_sha256": "31dd8972d08fb38b6d597d7f2ad0d1dc2ed5b2a9ad61c8b0b86db28a55d534c7",
+    "packaged_sha256": "31dd8972d08fb38b6d597d7f2ad0d1dc2ed5b2a9ad61c8b0b86db28a55d534c7"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-2_alpha_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-2_alpha_1e-1.yaml",
+    "original_sha256": "998319c1ff85c9d80ede54fc63bbf5e8dcffbd20010a8d7305992aed18e47f64",
+    "packaged_sha256": "998319c1ff85c9d80ede54fc63bbf5e8dcffbd20010a8d7305992aed18e47f64"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-2_alpha_3e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-2_alpha_3e-1.yaml",
+    "original_sha256": "dbf9db23fb2107129c41ccf07bfcb35925f33a178841bd616fb1f4ea54ae36b1",
+    "packaged_sha256": "dbf9db23fb2107129c41ccf07bfcb35925f33a178841bd616fb1f4ea54ae36b1"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-2_alpha_5e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-2_alpha_5e-1.yaml",
+    "original_sha256": "63e0d3b4c965c78146678c4ef52531f2576bee5f90bb81cfc7a108485ec4a125",
+    "packaged_sha256": "63e0d3b4c965c78146678c4ef52531f2576bee5f90bb81cfc7a108485ec4a125"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-2_alpha_7e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-2_alpha_7e-1.yaml",
+    "original_sha256": "efdc09d11807a1c53caf9f2f1520a4707bc2c1e6becc82219ec9464b294b6706",
+    "packaged_sha256": "efdc09d11807a1c53caf9f2f1520a4707bc2c1e6becc82219ec9464b294b6706"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-2_alpha_9e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-2_alpha_9e-1.yaml",
+    "original_sha256": "8f4011143d617472abf36c12e396d532b65f7757be03ad982bf4356d27c961b8",
+    "packaged_sha256": "8f4011143d617472abf36c12e396d532b65f7757be03ad982bf4356d27c961b8"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-3_alpha_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-3_alpha_0.yaml",
+    "original_sha256": "a82d6a55ff538a4a2575a1aab7a3c3eb872629af0c436101a3049e25e2082350",
+    "packaged_sha256": "a82d6a55ff538a4a2575a1aab7a3c3eb872629af0c436101a3049e25e2082350"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-3_alpha_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-3_alpha_1e-1.yaml",
+    "original_sha256": "b38aa26054191e0d849eb59767f93afdcb36b7387ef066a40bb6d4df53222071",
+    "packaged_sha256": "b38aa26054191e0d849eb59767f93afdcb36b7387ef066a40bb6d4df53222071"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-3_alpha_3e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-3_alpha_3e-1.yaml",
+    "original_sha256": "6c701ea19d93a19f2cb561bd8e9c07df6d202f31ad4535d93e1515fdfddc36de",
+    "packaged_sha256": "6c701ea19d93a19f2cb561bd8e9c07df6d202f31ad4535d93e1515fdfddc36de"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-3_alpha_5e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-3_alpha_5e-1.yaml",
+    "original_sha256": "118586436de508e0d0abe07e4cacaf60475f30c472f1155c673830afbc0401aa",
+    "packaged_sha256": "118586436de508e0d0abe07e4cacaf60475f30c472f1155c673830afbc0401aa"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-3_alpha_7e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-3_alpha_7e-1.yaml",
+    "original_sha256": "18e4a59f64a53192dd3b5d2645c7745a57903d4d7746a8f2055347442036da35",
+    "packaged_sha256": "18e4a59f64a53192dd3b5d2645c7745a57903d4d7746a8f2055347442036da35"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-3_alpha_9e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-3_alpha_9e-1.yaml",
+    "original_sha256": "1d5d40999e9e968185f48951a6e566cf842da28283fd9037c71d61810f9fe8a3",
+    "packaged_sha256": "1d5d40999e9e968185f48951a6e566cf842da28283fd9037c71d61810f9fe8a3"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-4_alpha_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-4_alpha_0.yaml",
+    "original_sha256": "d898f5ad995976be6d3baaa8beef3ecd2c35743237adbd5fd4de6b6af3f4c660",
+    "packaged_sha256": "d898f5ad995976be6d3baaa8beef3ecd2c35743237adbd5fd4de6b6af3f4c660"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-4_alpha_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-4_alpha_1e-1.yaml",
+    "original_sha256": "af2cb3706c7ffddc0c5642606630f0444dff58865a58af5fd7910674b5ab93c3",
+    "packaged_sha256": "af2cb3706c7ffddc0c5642606630f0444dff58865a58af5fd7910674b5ab93c3"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-4_alpha_3e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-4_alpha_3e-1.yaml",
+    "original_sha256": "d01aca11132c47ebcc56f3f648150db1f9e610e2db12329b915c607b89f6fb9e",
+    "packaged_sha256": "d01aca11132c47ebcc56f3f648150db1f9e610e2db12329b915c607b89f6fb9e"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-4_alpha_5e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-4_alpha_5e-1.yaml",
+    "original_sha256": "6b23ab7ab069112c5b36b071a5d88c9bb15541c45c0c7fac616b0a2b6d62b52c",
+    "packaged_sha256": "6b23ab7ab069112c5b36b071a5d88c9bb15541c45c0c7fac616b0a2b6d62b52c"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-4_alpha_7e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-4_alpha_7e-1.yaml",
+    "original_sha256": "27659a6d856865967341e235df1d65971bab14dfe796205d850f77b3b2f06c89",
+    "packaged_sha256": "27659a6d856865967341e235df1d65971bab14dfe796205d850f77b3b2f06c89"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-4_alpha_9e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-4_alpha_9e-1.yaml",
+    "original_sha256": "56b32dd1a774f3006bc67058355f54ea741d19d1cff4f895806a7013baeb8e43",
+    "packaged_sha256": "56b32dd1a774f3006bc67058355f54ea741d19d1cff4f895806a7013baeb8e43"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-5_alpha_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-5_alpha_0.yaml",
+    "original_sha256": "0d74d56ff90cc69a75aea639a4517ead31c8dd4773b1376bf8507437de59556d",
+    "packaged_sha256": "0d74d56ff90cc69a75aea639a4517ead31c8dd4773b1376bf8507437de59556d"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-5_alpha_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-5_alpha_1e-1.yaml",
+    "original_sha256": "3d217ecbbdc1cea40ec9a7c7a34a041ad0d68c0aa7cce330472175cd74d5175e",
+    "packaged_sha256": "3d217ecbbdc1cea40ec9a7c7a34a041ad0d68c0aa7cce330472175cd74d5175e"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-5_alpha_3e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-5_alpha_3e-1.yaml",
+    "original_sha256": "863f13b3664798836fdd21aa01c460ec6b77019b2c82b1925346e4dae531be08",
+    "packaged_sha256": "863f13b3664798836fdd21aa01c460ec6b77019b2c82b1925346e4dae531be08"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-5_alpha_5e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-5_alpha_5e-1.yaml",
+    "original_sha256": "d0ea6c07e20589f2fa7d0c1ab0ceca35baee9e4a506cbbbd46e11f54d206e886",
+    "packaged_sha256": "d0ea6c07e20589f2fa7d0c1ab0ceca35baee9e4a506cbbbd46e11f54d206e886"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-5_alpha_7e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-5_alpha_7e-1.yaml",
+    "original_sha256": "ae894ff49c3c3df64b648e2c709e643e6c0620a7d84b2ecafa24762573dd131c",
+    "packaged_sha256": "ae894ff49c3c3df64b648e2c709e643e6c0620a7d84b2ecafa24762573dd131c"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/CA_lr1e-5_alpha_9e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/CA_lr1e-5_alpha_9e-1.yaml",
+    "original_sha256": "a5fab536b54ba82c9abae0d0702376ced6b54fb26dbd5a4ed11868ba813f0cf8",
+    "packaged_sha256": "a5fab536b54ba82c9abae0d0702376ced6b54fb26dbd5a4ed11868ba813f0cf8"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/DG_RN101.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/DG_RN101.yaml",
+    "original_sha256": "2bcfc1d399434e5a2f4480788d7e3d29a775b93edd7a7702c9d468194091182c",
+    "packaged_sha256": "2bcfc1d399434e5a2f4480788d7e3d29a775b93edd7a7702c9d468194091182c"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/DG_VITB16.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/DG_VITB16.yaml",
+    "original_sha256": "29dd853c780f8223aa8d84d69f113e8b7c79a700d74a8afa88c960dedc5cf767",
+    "packaged_sha256": "29dd853c780f8223aa8d84d69f113e8b7c79a700d74a8afa88c960dedc5cf767"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/DG_VITB32.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/DG_VITB32.yaml",
+    "original_sha256": "59df970d79d986bec401c6d53c63341c348e5ef449d4952c019c92e0f3097978",
+    "packaged_sha256": "59df970d79d986bec401c6d53c63341c348e5ef449d4952c019c92e0f3097978"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/RLA_lr1e-2_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/RLA_lr1e-2_lambda_1_N.yaml",
+    "original_sha256": "c8a1f0283c1a9b765802189d54ad6149a5b4f38ae324a5d82faedfdfa5b8cd35",
+    "packaged_sha256": "c8a1f0283c1a9b765802189d54ad6149a5b4f38ae324a5d82faedfdfa5b8cd35"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/RLA_lr1e-3_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/RLA_lr1e-3_lambda_1_N.yaml",
+    "original_sha256": "aa209b93349d6f3edd0a6de225d54769fe6cb4a44027672e2353a0826ca0ad88",
+    "packaged_sha256": "aa209b93349d6f3edd0a6de225d54769fe6cb4a44027672e2353a0826ca0ad88"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/RLA_lr1e-4_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/RLA_lr1e-4_lambda_1_N.yaml",
+    "original_sha256": "1c3d9dd75e891b2f33b2471f873f0347d1437798f0797f4e96753cd1814a8719",
+    "packaged_sha256": "1c3d9dd75e891b2f33b2471f873f0347d1437798f0797f4e96753cd1814a8719"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/RLA_lr1e-5_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/RLA_lr1e-5_lambda_1_N.yaml",
+    "original_sha256": "031857a7e85596404f99c1d692f31c7b888ba60fcf15953154aa6985dd6864fe",
+    "packaged_sha256": "031857a7e85596404f99c1d692f31c7b888ba60fcf15953154aa6985dd6864fe"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/base_to_new_RN50.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/base_to_new_RN50.yaml",
+    "original_sha256": "d4d9e909929c8aba842a8bdd03d9bf2de395f05d067ded60cc989eda53d328a4",
+    "packaged_sha256": "d4d9e909929c8aba842a8bdd03d9bf2de395f05d067ded60cc989eda53d328a4"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/base_to_new_VITB16.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/base_to_new_VITB16.yaml",
+    "original_sha256": "c13ca32028597abcb49bf15fd0daeb29acbe5169a2412bac028d79745c6f54d6",
+    "packaged_sha256": "c13ca32028597abcb49bf15fd0daeb29acbe5169a2412bac028d79745c6f54d6"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/cross_dataset.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/cross_dataset.yaml",
+    "original_sha256": "d1904e7f3952475d270bc3f6abd5eb3886e639fb8ec0c47f7f7926ab566f9e90",
+    "packaged_sha256": "d1904e7f3952475d270bc3f6abd5eb3886e639fb8ec0c47f7f7926ab566f9e90"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_few_val.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_few_val.yaml",
+    "original_sha256": "3098c5e7df48b961f2524df1235cc32439e59244078b082190acc4a6eab52d11",
+    "packaged_sha256": "3098c5e7df48b961f2524df1235cc32439e59244078b082190acc4a6eab52d11"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_0.yaml",
+    "original_sha256": "4f60cb6f3e94dd5a4ab69b96aed8b6fd270a858c0c67662df8614c43be1d7184",
+    "packaged_sha256": "4f60cb6f3e94dd5a4ab69b96aed8b6fd270a858c0c67662df8614c43be1d7184"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1.yaml",
+    "original_sha256": "48c92dcb706700ad5488aa77018a0860de690dea28b94ab7200d7cc093e3f07e",
+    "packaged_sha256": "48c92dcb706700ad5488aa77018a0860de690dea28b94ab7200d7cc093e3f07e"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1_N.yaml",
+    "original_sha256": "69a8a32d007720c74f68108a72325fa5592265ad10f189486c54f07739d1e152",
+    "packaged_sha256": "69a8a32d007720c74f68108a72325fa5592265ad10f189486c54f07739d1e152"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1_N2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1_N2.yaml",
+    "original_sha256": "d7b667e76222c8b9a54257e5dc938f3d02aeafd336eda3a340a4f351e61597fc",
+    "packaged_sha256": "d7b667e76222c8b9a54257e5dc938f3d02aeafd336eda3a340a4f351e61597fc"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1e-1.yaml",
+    "original_sha256": "92261700c0c8af01372331398ad49c7d238ca0f8eebcc94372153c99787c372a",
+    "packaged_sha256": "92261700c0c8af01372331398ad49c7d238ca0f8eebcc94372153c99787c372a"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1e-2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-2_lambda_1e-2.yaml",
+    "original_sha256": "617b81a4f033fff946a9800723d36686f6440276ed277cc0242cf9a585eeb0dc",
+    "packaged_sha256": "617b81a4f033fff946a9800723d36686f6440276ed277cc0242cf9a585eeb0dc"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_0.yaml",
+    "original_sha256": "31b20c7fe21e3211a8c5d794dff57d4b335fb555218d066b59cf5b6f8ca3c604",
+    "packaged_sha256": "31b20c7fe21e3211a8c5d794dff57d4b335fb555218d066b59cf5b6f8ca3c604"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1.yaml",
+    "original_sha256": "c013d2daefa1790e52d85add1dca39f3b94d387fba66ac724ef331c909247c14",
+    "packaged_sha256": "c013d2daefa1790e52d85add1dca39f3b94d387fba66ac724ef331c909247c14"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1_N.yaml",
+    "original_sha256": "472a54322a784c6e4322ce639e4ede5d55afb320057ec0714067865efa3bee63",
+    "packaged_sha256": "472a54322a784c6e4322ce639e4ede5d55afb320057ec0714067865efa3bee63"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1_N2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1_N2.yaml",
+    "original_sha256": "69512d9d6b77a9dcd641aa9796839aecea5b737627c015fcba7dc12e84714987",
+    "packaged_sha256": "69512d9d6b77a9dcd641aa9796839aecea5b737627c015fcba7dc12e84714987"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1e-1.yaml",
+    "original_sha256": "cf7d30fd3865872852188bc5fa15dbea8cacfea8c4183fd99526cc473d842a16",
+    "packaged_sha256": "cf7d30fd3865872852188bc5fa15dbea8cacfea8c4183fd99526cc473d842a16"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1e-2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-3_lambda_1e-2.yaml",
+    "original_sha256": "3fe7811316d4e211d715e3d0d465ace124a651d7ce4d0b15ded7600c632d267f",
+    "packaged_sha256": "3fe7811316d4e211d715e3d0d465ace124a651d7ce4d0b15ded7600c632d267f"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_0.yaml",
+    "original_sha256": "82ffe5ed36e0381b391258dc280ce52bb95ce8795ca1e9edf7f1b3bf796cc221",
+    "packaged_sha256": "82ffe5ed36e0381b391258dc280ce52bb95ce8795ca1e9edf7f1b3bf796cc221"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1.yaml",
+    "original_sha256": "9711c1fd0b6ae678fcff3b1224aa469dd87a7733df93be6972ad9723d944f154",
+    "packaged_sha256": "9711c1fd0b6ae678fcff3b1224aa469dd87a7733df93be6972ad9723d944f154"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1_N.yaml",
+    "original_sha256": "fc0a0957208b72cc0972bdbdc9eec7c6a403296424f5b9e545a2b37dfc8347e4",
+    "packaged_sha256": "fc0a0957208b72cc0972bdbdc9eec7c6a403296424f5b9e545a2b37dfc8347e4"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1_N2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1_N2.yaml",
+    "original_sha256": "3e5b114c06f30cd94e810ed53366829911e83164df18b6817cf43e2e5fea4ce4",
+    "packaged_sha256": "3e5b114c06f30cd94e810ed53366829911e83164df18b6817cf43e2e5fea4ce4"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1e-1.yaml",
+    "original_sha256": "bc55d04ca8c70f34fcf13ae12bf083df1aae3f2eac1bda8481fdf2b4859b3afb",
+    "packaged_sha256": "bc55d04ca8c70f34fcf13ae12bf083df1aae3f2eac1bda8481fdf2b4859b3afb"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1e-2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-4_lambda_1e-2.yaml",
+    "original_sha256": "33a6467ba76945b159d82a320f7c7de7ebb6617103f0508845ddb9323cac8f1c",
+    "packaged_sha256": "33a6467ba76945b159d82a320f7c7de7ebb6617103f0508845ddb9323cac8f1c"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_0.yaml",
+    "original_sha256": "90e91be3d2996f60f4802d1f731e9ec585c1668e07322423e4bf8c1c9bec89c8",
+    "packaged_sha256": "90e91be3d2996f60f4802d1f731e9ec585c1668e07322423e4bf8c1c9bec89c8"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1.yaml",
+    "original_sha256": "7df3f7e0f04d1c83c567e9a01539d17fa37062bde93f663716868442225ff0fe",
+    "packaged_sha256": "7df3f7e0f04d1c83c567e9a01539d17fa37062bde93f663716868442225ff0fe"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1_N.yaml",
+    "original_sha256": "3486d01a383b4d16ea7a7059de5b92c3783390d30721d656987bbe9f8a5f83b4",
+    "packaged_sha256": "3486d01a383b4d16ea7a7059de5b92c3783390d30721d656987bbe9f8a5f83b4"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1_N2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1_N2.yaml",
+    "original_sha256": "b193d79140090e71dca38ce7728f478fefd9bf43d2b0ec7b5db167541ad86011",
+    "packaged_sha256": "b193d79140090e71dca38ce7728f478fefd9bf43d2b0ec7b5db167541ad86011"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1e-1.yaml",
+    "original_sha256": "91582aac4c700e784101a5d04506622bc5b5db69b63d5b5bd66da1d38a256cfe",
+    "packaged_sha256": "91582aac4c700e784101a5d04506622bc5b5db69b63d5b5bd66da1d38a256cfe"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1e-2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-5_lambda_1e-2.yaml",
+    "original_sha256": "414fb10a05f35fc48cad5eb6c100310b2c012b13b4e7bf3431926f9af7e77dca",
+    "packaged_sha256": "414fb10a05f35fc48cad5eb6c100310b2c012b13b4e7bf3431926f9af7e77dca"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-6_lambda_0.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-6_lambda_0.yaml",
+    "original_sha256": "f1a0db600ba4c3077bae6c6ebe0699b7afe35a03e37dc13f7189b00696ef1b0f",
+    "packaged_sha256": "f1a0db600ba4c3077bae6c6ebe0699b7afe35a03e37dc13f7189b00696ef1b0f"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-6_lambda_1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-6_lambda_1.yaml",
+    "original_sha256": "6ee0ca803500f22c65d7e1d0adc973c6716f353e58e4c2fea0b0fee9f9b5eb2d",
+    "packaged_sha256": "6ee0ca803500f22c65d7e1d0adc973c6716f353e58e4c2fea0b0fee9f9b5eb2d"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-6_lambda_1e-1.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-6_lambda_1e-1.yaml",
+    "original_sha256": "af7bbf7c1e6a23e446721f4df64b8166e3eb935c1ea73bd4ea91720cb72c53c1",
+    "packaged_sha256": "af7bbf7c1e6a23e446721f4df64b8166e3eb935c1ea73bd4ea91720cb72c53c1"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/few_shot_no_val_lr1e-6_lambda_1e-2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/few_shot_no_val_lr1e-6_lambda_1e-2.yaml",
+    "original_sha256": "417a0d16bb5287de89885b8617a4ef6a5d8739283ad996a40c56d745515caccf",
+    "packaged_sha256": "417a0d16bb5287de89885b8617a4ef6a5d8739283ad996a40c56d745515caccf"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/full_ft.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/full_ft.yaml",
+    "original_sha256": "322dc0413c55fc7ac258cdec328f40b3c3354964f0db26fa3e7ed732c5cc014b",
+    "packaged_sha256": "322dc0413c55fc7ac258cdec328f40b3c3354964f0db26fa3e7ed732c5cc014b"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/last_layer_ft_lr1e-4.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/last_layer_ft_lr1e-4.yaml",
+    "original_sha256": "30e2070e42badfee5ebba65f8d3865420a9993df1e4a053736617ceee0ed59c9",
+    "packaged_sha256": "30e2070e42badfee5ebba65f8d3865420a9993df1e4a053736617ceee0ed59c9"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/last_layer_ft_lr1e-5.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/last_layer_ft_lr1e-5.yaml",
+    "original_sha256": "44ea2312a22734f957d7f318194ca9e34484991d8027c5d6a212580d2ef2d0db",
+    "packaged_sha256": "44ea2312a22734f957d7f318194ca9e34484991d8027c5d6a212580d2ef2d0db"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/new_classes_eval_RN50.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/new_classes_eval_RN50.yaml",
+    "original_sha256": "4d01d8c7580754f1874fb4688867bb994ef71528675ec8dc9fa1d1b23d374218",
+    "packaged_sha256": "4d01d8c7580754f1874fb4688867bb994ef71528675ec8dc9fa1d1b23d374218"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/new_classes_eval_VITB16.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/new_classes_eval_VITB16.yaml",
+    "original_sha256": "b97c1525f84b8ad1897b07d5e0d49fe2fa4eeaa887abfba148e9bf72b64e830f",
+    "packaged_sha256": "b97c1525f84b8ad1897b07d5e0d49fe2fa4eeaa887abfba148e9bf72b64e830f"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/prolip_taskres.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/prolip_taskres.yaml",
+    "original_sha256": "1c008758f4f4e79a3a1cec53187debda3a8bc8cadce04a55601c5706e9fdfe65",
+    "packaged_sha256": "1c008758f4f4e79a3a1cec53187debda3a8bc8cadce04a55601c5706e9fdfe65"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/prolip_text_lr1e-2_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/prolip_text_lr1e-2_lambda_1_N.yaml",
+    "original_sha256": "26bdcd2647357c759290e8a8f5a02001a69dfdd1d264ffc83f0ebaba11808fe8",
+    "packaged_sha256": "26bdcd2647357c759290e8a8f5a02001a69dfdd1d264ffc83f0ebaba11808fe8"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/prolip_text_lr1e-3_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/prolip_text_lr1e-3_lambda_1_N.yaml",
+    "original_sha256": "b7b8ef3a5488490561ce682f91bc9209cf005f88b15d8e559ffe5e7d56b4c7da",
+    "packaged_sha256": "b7b8ef3a5488490561ce682f91bc9209cf005f88b15d8e559ffe5e7d56b4c7da"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/prolip_text_lr1e-4_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/prolip_text_lr1e-4_lambda_1_N.yaml",
+    "original_sha256": "fcedf8e80484aa6b43f9c32d6abd459fa818e210448b99feb1a6b88d615997f5",
+    "packaged_sha256": "fcedf8e80484aa6b43f9c32d6abd459fa818e210448b99feb1a6b88d615997f5"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/prolip_text_lr1e-5_lambda_1_N.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/prolip_text_lr1e-5_lambda_1_N.yaml",
+    "original_sha256": "d239545a69a379da8b13fc35210d46cf8a6cb205717a916aa9426d5079c0fbf0",
+    "packaged_sha256": "d239545a69a379da8b13fc35210d46cf8a6cb205717a916aa9426d5079c0fbf0"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/prolip_tip.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/prolip_tip.yaml",
+    "original_sha256": "2b7b3cd9bf2a100aa8d7338f98167df45ea5666ea1e2cdd231dfb68bc9021b02",
+    "packaged_sha256": "2b7b3cd9bf2a100aa8d7338f98167df45ea5666ea1e2cdd231dfb68bc9021b02"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/save_feat.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/save_feat.yaml",
+    "original_sha256": "92e0adeac9285f82087ca93b2f289931198d03f34eba03b4be02c7983585ccc7",
+    "packaged_sha256": "92e0adeac9285f82087ca93b2f289931198d03f34eba03b4be02c7983585ccc7"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/save_feat_RN101.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/save_feat_RN101.yaml",
+    "original_sha256": "18535c4624f6a72f54b94e733e375e5aa7d52a8d0335ea444d5249dcd324da26",
+    "packaged_sha256": "18535c4624f6a72f54b94e733e375e5aa7d52a8d0335ea444d5249dcd324da26"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/save_feat_VITB16.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/save_feat_VITB16.yaml",
+    "original_sha256": "b3cc520ae13f8a4380f9c1cab97d9e54f79c240347918c9795bdcb660747b668",
+    "packaged_sha256": "b3cc520ae13f8a4380f9c1cab97d9e54f79c240347918c9795bdcb660747b668"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/experiments/save_feat_VITB32.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/experiments/save_feat_VITB32.yaml",
+    "original_sha256": "6414a80c135e367a5573897a3a714684359bcdcf44555a4d093c5b3a0806ea89",
+    "packaged_sha256": "6414a80c135e367a5573897a3a714684359bcdcf44555a4d093c5b3a0806ea89"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/fgvc.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/fgvc.yaml",
+    "original_sha256": "c3c8dc84b0e70002d7c0c1f933dd58cfcc90ffbae80461e02497a0a3bd7daa08",
+    "packaged_sha256": "c3c8dc84b0e70002d7c0c1f933dd58cfcc90ffbae80461e02497a0a3bd7daa08"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/food101.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/food101.yaml",
+    "original_sha256": "2e6fe4a64a938fb2846c5ac86c96c788edaeb88d69e0a9a4322160b4f2ebcdc7",
+    "packaged_sha256": "2e6fe4a64a938fb2846c5ac86c96c788edaeb88d69e0a9a4322160b4f2ebcdc7"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/imagenet.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/imagenet.yaml",
+    "original_sha256": "2dce555566c325f3b6b114a4e0ef3dc3e4bbacb744f8c248a4f04879eb5af4db",
+    "packaged_sha256": "2dce555566c325f3b6b114a4e0ef3dc3e4bbacb744f8c248a4f04879eb5af4db"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/imagenet_a.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/imagenet_a.yaml",
+    "original_sha256": "60abe93c417ed440a8e99548f2adc73f6d0c254b3b6f0d2d1d36a79786fecddf",
+    "packaged_sha256": "60abe93c417ed440a8e99548f2adc73f6d0c254b3b6f0d2d1d36a79786fecddf"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/imagenet_r.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/imagenet_r.yaml",
+    "original_sha256": "956aa2ac37f580dbe19537b0232e70a045389acc9bbfdc7ddfc3d1a3a32881ae",
+    "packaged_sha256": "956aa2ac37f580dbe19537b0232e70a045389acc9bbfdc7ddfc3d1a3a32881ae"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/imagenet_sketch.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/imagenet_sketch.yaml",
+    "original_sha256": "64c6c7beb97fbb93a0df198c4749960619dc3773d587b8ef782848ea5d38d359",
+    "packaged_sha256": "64c6c7beb97fbb93a0df198c4749960619dc3773d587b8ef782848ea5d38d359"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/imagenetv2.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/imagenetv2.yaml",
+    "original_sha256": "42d5aeccbd9e17a129dcfe31d78b7027492f8bb3e80140e57cfdf8fbacc60574",
+    "packaged_sha256": "42d5aeccbd9e17a129dcfe31d78b7027492f8bb3e80140e57cfdf8fbacc60574"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/oxford_flowers.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/oxford_flowers.yaml",
+    "original_sha256": "950aedbffc7b3d695804b3a519c84f481123a8d35862f3c971ac00261dad6356",
+    "packaged_sha256": "950aedbffc7b3d695804b3a519c84f481123a8d35862f3c971ac00261dad6356"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/oxford_pets.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/oxford_pets.yaml",
+    "original_sha256": "2c7265232ff4381bf94f8d5845bd1be6ca36ab8689fdecd809550b0fe100023b",
+    "packaged_sha256": "2c7265232ff4381bf94f8d5845bd1be6ca36ab8689fdecd809550b0fe100023b"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/stanford_cars.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/stanford_cars.yaml",
+    "original_sha256": "a170ff4d53c19c45ff32f11e4865fff6ad12c4223194a7fd377b77f656ccd37e",
+    "packaged_sha256": "a170ff4d53c19c45ff32f11e4865fff6ad12c4223194a7fd377b77f656ccd37e"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/sun397.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/sun397.yaml",
+    "original_sha256": "50c9df9bbfeaae6db1993d3c1d9c2fd9dfb60b6d0b86d72aa7c3b3f240344fbf",
+    "packaged_sha256": "50c9df9bbfeaae6db1993d3c1d9c2fd9dfb60b6d0b86d72aa7c3b3f240344fbf"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/configs/ucf101.yaml",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/configs/ucf101.yaml",
+    "original_sha256": "29bdae3131a03c317dcae821e70010880be4562d7f53d89d70dc54bde3d2a26f",
+    "packaged_sha256": "29bdae3131a03c317dcae821e70010880be4562d7f53d89d70dc54bde3d2a26f"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/__init__.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/__init__.py",
+    "original_sha256": "cce43664daa5d96a3cfb6d63196d9ab564032475634056285236510a9945c3bb",
+    "packaged_sha256": "cce43664daa5d96a3cfb6d63196d9ab564032475634056285236510a9945c3bb"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/caltech101.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/caltech101.py",
+    "original_sha256": "3516938ddd156b6371c768a2a5884073986e5b7213464083984c7dee4245ddfa",
+    "packaged_sha256": "3516938ddd156b6371c768a2a5884073986e5b7213464083984c7dee4245ddfa"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/dtd.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/dtd.py",
+    "original_sha256": "fcd6334220994ecbaccc241a22d747a072224dacf990bdb22036452164eae220",
+    "packaged_sha256": "fcd6334220994ecbaccc241a22d747a072224dacf990bdb22036452164eae220"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/eurosat.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/eurosat.py",
+    "original_sha256": "5d49514785e1f7794998edf7541eaf086cf0f62b1c8378bffe427c9ae471ce4d",
+    "packaged_sha256": "5d49514785e1f7794998edf7541eaf086cf0f62b1c8378bffe427c9ae471ce4d"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/fgvc.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/fgvc.py",
+    "original_sha256": "e71737ca43ed0da12b4937bf78fc9afe0d535d912398a5a5515824936facc459",
+    "packaged_sha256": "e71737ca43ed0da12b4937bf78fc9afe0d535d912398a5a5515824936facc459"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/food101.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/food101.py",
+    "original_sha256": "d82a2616fe6cf2d5a996d78da4f017b6c816a617c4c2b39040dad0f6e1076518",
+    "packaged_sha256": "d82a2616fe6cf2d5a996d78da4f017b6c816a617c4c2b39040dad0f6e1076518"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/imagenet.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/imagenet.py",
+    "original_sha256": "943cb781c28fbfc656046e132186339d4708d3608f7113078baeaec1980bf03c",
+    "packaged_sha256": "943cb781c28fbfc656046e132186339d4708d3608f7113078baeaec1980bf03c"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/imagenet_a.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/imagenet_a.py",
+    "original_sha256": "37d94a83d93ae8d5f2d1e244c08c92532270fe6fa33c5807e7c4483adb237bda",
+    "packaged_sha256": "37d94a83d93ae8d5f2d1e244c08c92532270fe6fa33c5807e7c4483adb237bda"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/imagenet_r.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/imagenet_r.py",
+    "original_sha256": "2c873dedd0fd86333404ecd25297365e25c46d7bf6fbb3682973b361b4431483",
+    "packaged_sha256": "2c873dedd0fd86333404ecd25297365e25c46d7bf6fbb3682973b361b4431483"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/imagenet_sketch.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/imagenet_sketch.py",
+    "original_sha256": "718e79dd40ac876f8cefa13348a88736bf63f93d9386e7fe5f6289f7b62c71ef",
+    "packaged_sha256": "718e79dd40ac876f8cefa13348a88736bf63f93d9386e7fe5f6289f7b62c71ef"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/imagenetv2.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/imagenetv2.py",
+    "original_sha256": "c22f51e04589509a114149681b1ad391a85d14189964aa9c550f3cb11ed2209e",
+    "packaged_sha256": "c22f51e04589509a114149681b1ad391a85d14189964aa9c550f3cb11ed2209e"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/oxford_flowers.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/oxford_flowers.py",
+    "original_sha256": "5dc799638a3d4f0edcdc6663fac602f6a1688ea4b739f0b785db9d342d14b412",
+    "packaged_sha256": "5dc799638a3d4f0edcdc6663fac602f6a1688ea4b739f0b785db9d342d14b412"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/oxford_pets.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/oxford_pets.py",
+    "original_sha256": "ea9b8fa4a2a96aa4baf9cc0aea36cca5fff3b0bd810dbe15893b2b83bec95923",
+    "packaged_sha256": "ea9b8fa4a2a96aa4baf9cc0aea36cca5fff3b0bd810dbe15893b2b83bec95923"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/stanford_cars.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/stanford_cars.py",
+    "original_sha256": "40e226d2669d9430c11300f507da4caede54237caa9ea9060e856b2d694ce204",
+    "packaged_sha256": "40e226d2669d9430c11300f507da4caede54237caa9ea9060e856b2d694ce204"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/sun397.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/sun397.py",
+    "original_sha256": "693a43ec26dbe4e1c964361d4e14a30d83f1bee94bd76cd3d7d806fc9d2f06fa",
+    "packaged_sha256": "693a43ec26dbe4e1c964361d4e14a30d83f1bee94bd76cd3d7d806fc9d2f06fa"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/ucf101.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/ucf101.py",
+    "original_sha256": "e591613563fb9e05d77467fa660cfd9a916c3e59c8b859fcee68d1d7eec8673d",
+    "packaged_sha256": "e591613563fb9e05d77467fa660cfd9a916c3e59c8b859fcee68d1d7eec8673d"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/datasets/utils.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/datasets/utils.py",
+    "original_sha256": "5411afb8dd7bc52051fd2614a24e85891a9cb338923fa0b7b52caa32f23bdac7",
+    "packaged_sha256": "5411afb8dd7bc52051fd2614a24e85891a9cb338923fa0b7b52caa32f23bdac7"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/CLIP_ADAPTER.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/CLIP_ADAPTER.py",
+    "original_sha256": "19f2b6be59200937b8865098475fba20c6b50e85d19c177bdc95998a93bb863c",
+    "packaged_sha256": "19f2b6be59200937b8865098475fba20c6b50e85d19c177bdc95998a93bb863c"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/Full_FT.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/Full_FT.py",
+    "original_sha256": "dd7282eec759be65abe337a5af49e6c399582cc37e8e6f4a7f2a7b76d6cddb37",
+    "packaged_sha256": "dd7282eec759be65abe337a5af49e6c399582cc37e8e6f4a7f2a7b76d6cddb37"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/Last_Layer_FT.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/Last_Layer_FT.py",
+    "original_sha256": "579b5f2557b6558197d9c8296f52dedb0fadc118e6ee9a962476ea66d659460d",
+    "packaged_sha256": "579b5f2557b6558197d9c8296f52dedb0fadc118e6ee9a962476ea66d659460d"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/ProLIP.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/ProLIP.py",
+    "original_sha256": "f72cfd92e011d4a6d4a20aee3b0debbf50c31e1b4182665531f9311ef8b121bf",
+    "packaged_sha256": "f72cfd92e011d4a6d4a20aee3b0debbf50c31e1b4182665531f9311ef8b121bf"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/ProLIP_TaskRes.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/ProLIP_TaskRes.py",
+    "original_sha256": "c44237d0ecab0b86d65abab90a737a5208f38560763a0cbd90fc22e92ad26a07",
+    "packaged_sha256": "c44237d0ecab0b86d65abab90a737a5208f38560763a0cbd90fc22e92ad26a07"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/ProLIP_Tip.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/ProLIP_Tip.py",
+    "original_sha256": "736e870a1228a6719090abb53db398fdc23026997f245a238318eefc0ddd7311",
+    "packaged_sha256": "736e870a1228a6719090abb53db398fdc23026997f245a238318eefc0ddd7311"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/ProLIP_eval.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/ProLIP_eval.py",
+    "original_sha256": "5593e8b1e1cc60315fc2e1833fde7da40c36650821452b40324e670bcd0d8680",
+    "packaged_sha256": "5593e8b1e1cc60315fc2e1833fde7da40c36650821452b40324e670bcd0d8680"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/ProLIP_text.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/ProLIP_text.py",
+    "original_sha256": "9ac446da1b015ddb4f258c423cd4037a5f71d6234a76c34a4517b8bc113b49fd",
+    "packaged_sha256": "9ac446da1b015ddb4f258c423cd4037a5f71d6234a76c34a4517b8bc113b49fd"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/RegLinearAdapter.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/RegLinearAdapter.py",
+    "original_sha256": "60ce582bbd7b9f5a69a56122796a923ce106200aaf6e69e1c14cd0e5ccc1de1a",
+    "packaged_sha256": "60ce582bbd7b9f5a69a56122796a923ce106200aaf6e69e1c14cd0e5ccc1de1a"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/ZS_CLIP.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/ZS_CLIP.py",
+    "original_sha256": "68d031d4708b9065739f26853d9ae997fd4bebd44e2360aee6627746402bb76d",
+    "packaged_sha256": "68d031d4708b9065739f26853d9ae997fd4bebd44e2360aee6627746402bb76d"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/__init__.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/__init__.py",
+    "original_sha256": "fe6059d69318cf7cbc0428a33f4dd55ed4e9f7bffd37f5f80c97cd5b66e09fbe",
+    "packaged_sha256": "fe6059d69318cf7cbc0428a33f4dd55ed4e9f7bffd37f5f80c97cd5b66e09fbe"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/clip_adapter.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/clip_adapter.py",
+    "original_sha256": "a6ae164ffb9c509129377b8c8b6018219a10ce55645af90c1b867eae904d581d",
+    "packaged_sha256": "a6ae164ffb9c509129377b8c8b6018219a10ce55645af90c1b867eae904d581d"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/coop.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/coop.py",
+    "original_sha256": "e61af57e92369852aab88f47302d8d9b60d87d4e4549f110001e5f58bbefd4e7",
+    "packaged_sha256": "e61af57e92369852aab88f47302d8d9b60d87d4e4549f110001e5f58bbefd4e7"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/linear_probe.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/linear_probe.py",
+    "original_sha256": "022be0b7af800b51df4fb4734aff7fbdbd9519992d82c670029b5b09b299cabd",
+    "packaged_sha256": "022be0b7af800b51df4fb4734aff7fbdbd9519992d82c670029b5b09b299cabd"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/linear_probe_p2.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/linear_probe_p2.py",
+    "original_sha256": "837e2b236b4eb2a47edf1bef28c46eac578f657ec8c9f40d3ed04bcb58ae1509",
+    "packaged_sha256": "837e2b236b4eb2a47edf1bef28c46eac578f657ec8c9f40d3ed04bcb58ae1509"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/method.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/method.py",
+    "original_sha256": "075fc680a39e1a657b20f1a2b31fc372dead002862ce9a326681174deb711252",
+    "packaged_sha256": "075fc680a39e1a657b20f1a2b31fc372dead002862ce9a326681174deb711252"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/tip_adapter.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/tip_adapter.py",
+    "original_sha256": "a4001cade4e7b77a6196e896390211ea5ffc9fbf6710bee000b65a05082bc2e3",
+    "packaged_sha256": "a4001cade4e7b77a6196e896390211ea5ffc9fbf6710bee000b65a05082bc2e3"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/methods/utils.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/methods/utils.py",
+    "original_sha256": "b47e1040c2a4b8d4406f2e22b19a660b2f0c93ecfe5f5b9db3ecd886c204799c",
+    "packaged_sha256": "b47e1040c2a4b8d4406f2e22b19a660b2f0c93ecfe5f5b9db3ecd886c204799c"
+  },
+  {
+    "path": "reproductions/third_party/ProLIP/utils.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/source/ProLIP/utils.py",
+    "original_sha256": "64ee1ef2f786b315a390175298c20016bd71d4f2d93d9e55c53e71bb4fc9af9e",
+    "packaged_sha256": "64ee1ef2f786b315a390175298c20016bd71d4f2d93d9e55c53e71bb4fc9af9e"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/LICENSE",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/LICENSE",
+    "original_sha256": "60558e92b91cf3019d50545eb0d863fd2c47ff8e8415bc2a16c5a52015efa312",
+    "packaged_sha256": "60558e92b91cf3019d50545eb0d863fd2c47ff8e8415bc2a16c5a52015efa312"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/README.md",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/README.md",
+    "original_sha256": "9c29af3ffd331d0417c49c11c556a72857046ffc22688720977bd093bd66b7ed",
+    "packaged_sha256": "9c29af3ffd331d0417c49c11c556a72857046ffc22688720977bd093bd66b7ed"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/clip/__init__.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/clip/__init__.py",
+    "original_sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+    "packaged_sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/clip/bpe_simple_vocab_16e6.txt.gz",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/clip/bpe_simple_vocab_16e6.txt.gz",
+    "original_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+    "packaged_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/clip/clip.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/clip/clip.py",
+    "original_sha256": "30d707b70634b7f667e66bc85c0b23f4cbc672f595cb9a088bcd4622d8059429",
+    "packaged_sha256": "30d707b70634b7f667e66bc85c0b23f4cbc672f595cb9a088bcd4622d8059429"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/clip/model.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/clip/model.py",
+    "original_sha256": "f11ce0cda24e9d92c8aa8dfe2380dc850ebfa3d25c5709f5f7a2d39c65963be6",
+    "packaged_sha256": "f11ce0cda24e9d92c8aa8dfe2380dc850ebfa3d25c5709f5f7a2d39c65963be6"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/clip/simple_tokenizer.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/clip/simple_tokenizer.py",
+    "original_sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+    "packaged_sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/btmri.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/btmri.yaml",
+    "original_sha256": "41df60a2d1ae3f22680cc2d0723e8734d8710265668b8a1b89060c18e0aa8fc3",
+    "packaged_sha256": "41df60a2d1ae3f22680cc2d0723e8734d8710265668b8a1b89060c18e0aa8fc3"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/caltech101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/caltech101.yaml",
+    "original_sha256": "78d6ae161b15c3b87b68eaa6eee11f884085d968256a71ae556bb20c4171e227",
+    "packaged_sha256": "78d6ae161b15c3b87b68eaa6eee11f884085d968256a71ae556bb20c4171e227"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/chmnist.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/chmnist.yaml",
+    "original_sha256": "a3d7738a6c0c5aafe7ba699c59537ca1dbe37e49c83db7fa6a49f860af6a6423",
+    "packaged_sha256": "a3d7738a6c0c5aafe7ba699c59537ca1dbe37e49c83db7fa6a49f860af6a6423"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/covid.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/covid.yaml",
+    "original_sha256": "ab735e675b03b8b8bbaa2ab1f726c4ab5add923a3c910fd2993ab458d0b65ced",
+    "packaged_sha256": "ab735e675b03b8b8bbaa2ab1f726c4ab5add923a3c910fd2993ab458d0b65ced"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/ctkidney.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/ctkidney.yaml",
+    "original_sha256": "eff644cd695bf8e1778f0dd22931b9bddfb8f0c97512c6cd871edd27139b6bbd",
+    "packaged_sha256": "eff644cd695bf8e1778f0dd22931b9bddfb8f0c97512c6cd871edd27139b6bbd"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/dtd.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/dtd.yaml",
+    "original_sha256": "78d6ae161b15c3b87b68eaa6eee11f884085d968256a71ae556bb20c4171e227",
+    "packaged_sha256": "78d6ae161b15c3b87b68eaa6eee11f884085d968256a71ae556bb20c4171e227"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/eurosat.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/eurosat.yaml",
+    "original_sha256": "78d6ae161b15c3b87b68eaa6eee11f884085d968256a71ae556bb20c4171e227",
+    "packaged_sha256": "78d6ae161b15c3b87b68eaa6eee11f884085d968256a71ae556bb20c4171e227"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/fgvc_aircraft.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/fgvc_aircraft.yaml",
+    "original_sha256": "fa0b9f0c5a64b3f4491a8eb5bfd8abd2442bca57427eba2f6ee58091c975490c",
+    "packaged_sha256": "fa0b9f0c5a64b3f4491a8eb5bfd8abd2442bca57427eba2f6ee58091c975490c"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/food101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/food101.yaml",
+    "original_sha256": "9eb0fef95ade31874c6889edb228dd2e8dd9dc6be41f41b4a526a66ecac6484f",
+    "packaged_sha256": "9eb0fef95ade31874c6889edb228dd2e8dd9dc6be41f41b4a526a66ecac6484f"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/imagenet.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/imagenet.yaml",
+    "original_sha256": "b378853a296b675bd6ad2ddb3799614f5b25f8db79d5b85089bb03f8406206f0",
+    "packaged_sha256": "b378853a296b675bd6ad2ddb3799614f5b25f8db79d5b85089bb03f8406206f0"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/kneexray.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/kneexray.yaml",
+    "original_sha256": "667e29cfa32ca8c403dfa5edb5e6e24fea3829039b7d72064bce6a2efded2bf5",
+    "packaged_sha256": "667e29cfa32ca8c403dfa5edb5e6e24fea3829039b7d72064bce6a2efded2bf5"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/kvasir.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/kvasir.yaml",
+    "original_sha256": "af594f09afea2901a9ad379b58a806c92a98970a20a0dc4d390b1a93b64a82b6",
+    "packaged_sha256": "af594f09afea2901a9ad379b58a806c92a98970a20a0dc4d390b1a93b64a82b6"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/lungcolon.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/lungcolon.yaml",
+    "original_sha256": "7dbf4e591ddd44103e3be2f5cdba228745d8a2894cddcfa5d03b44811017985e",
+    "packaged_sha256": "7dbf4e591ddd44103e3be2f5cdba228745d8a2894cddcfa5d03b44811017985e"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/octmnist.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/octmnist.yaml",
+    "original_sha256": "874a45b0b30dd1b53a58fae3548e597323e6a31782bf884777b8eaa60b841901",
+    "packaged_sha256": "874a45b0b30dd1b53a58fae3548e597323e6a31782bf884777b8eaa60b841901"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/oxford_flowers.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/oxford_flowers.yaml",
+    "original_sha256": "8b8df267a79c708cd49fc27ea8284d3c813b2ec318ab29e49b1b453123f2f1bc",
+    "packaged_sha256": "8b8df267a79c708cd49fc27ea8284d3c813b2ec318ab29e49b1b453123f2f1bc"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/oxford_pets.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/oxford_pets.yaml",
+    "original_sha256": "abfa1f8e477051a68aeedeb6b729b63d095f2af3e10d3e2cfdf12102efff1a4d",
+    "packaged_sha256": "abfa1f8e477051a68aeedeb6b729b63d095f2af3e10d3e2cfdf12102efff1a4d"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/retina.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/retina.yaml",
+    "original_sha256": "91a3f87a2cdd4c7ae02d3d28fe322ea3dfec7c04ffc1e2443f29ab7334e98f21",
+    "packaged_sha256": "91a3f87a2cdd4c7ae02d3d28fe322ea3dfec7c04ffc1e2443f29ab7334e98f21"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/stanford_cars.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/stanford_cars.yaml",
+    "original_sha256": "b378853a296b675bd6ad2ddb3799614f5b25f8db79d5b85089bb03f8406206f0",
+    "packaged_sha256": "b378853a296b675bd6ad2ddb3799614f5b25f8db79d5b85089bb03f8406206f0"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/sun397.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/sun397.yaml",
+    "original_sha256": "b378853a296b675bd6ad2ddb3799614f5b25f8db79d5b85089bb03f8406206f0",
+    "packaged_sha256": "b378853a296b675bd6ad2ddb3799614f5b25f8db79d5b85089bb03f8406206f0"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/base2new/ucf101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/base2new/ucf101.yaml",
+    "original_sha256": "b378853a296b675bd6ad2ddb3799614f5b25f8db79d5b85089bb03f8406206f0",
+    "packaged_sha256": "b378853a296b675bd6ad2ddb3799614f5b25f8db79d5b85089bb03f8406206f0"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/caltech101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/caltech101.yaml",
+    "original_sha256": "2e5ecf5efc04acfd67152d06a09fddbe737e33869ec9a3df1a4dd87adedc6925",
+    "packaged_sha256": "2e5ecf5efc04acfd67152d06a09fddbe737e33869ec9a3df1a4dd87adedc6925"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/dtd.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/dtd.yaml",
+    "original_sha256": "efefbd479f8872e29d9b353fb37c7b6e1437994025a4874296e4f73cc09c8ad8",
+    "packaged_sha256": "efefbd479f8872e29d9b353fb37c7b6e1437994025a4874296e4f73cc09c8ad8"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/eurosat.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/eurosat.yaml",
+    "original_sha256": "786fe619aa4a492ef8bfbaaaedc155e94c1d6bf6c83c156d84f0b4ac142b833e",
+    "packaged_sha256": "786fe619aa4a492ef8bfbaaaedc155e94c1d6bf6c83c156d84f0b4ac142b833e"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/fgvc_aircraft.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/fgvc_aircraft.yaml",
+    "original_sha256": "fc5c1dde6aeb9553ad08106ea7bb26c587290f093c632239207443ec36fadde6",
+    "packaged_sha256": "fc5c1dde6aeb9553ad08106ea7bb26c587290f093c632239207443ec36fadde6"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/food101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/food101.yaml",
+    "original_sha256": "d33168e84ebf6f5da1b4a7ab3a7cebab4c6e5064c5e70ce2b1d129a8361e61ce",
+    "packaged_sha256": "d33168e84ebf6f5da1b4a7ab3a7cebab4c6e5064c5e70ce2b1d129a8361e61ce"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/imagenet.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/imagenet.yaml",
+    "original_sha256": "2e5ecf5efc04acfd67152d06a09fddbe737e33869ec9a3df1a4dd87adedc6925",
+    "packaged_sha256": "2e5ecf5efc04acfd67152d06a09fddbe737e33869ec9a3df1a4dd87adedc6925"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/oxford_flowers.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/oxford_flowers.yaml",
+    "original_sha256": "34903bbb19c9f5a77d7bfefa6dff77004e2eca052315a49e6306848e36f05d16",
+    "packaged_sha256": "34903bbb19c9f5a77d7bfefa6dff77004e2eca052315a49e6306848e36f05d16"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/oxford_pets.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/oxford_pets.yaml",
+    "original_sha256": "698d466f2075114685adbfb91c60d95f0e90b79173ee9a93bc74d526b4743d1e",
+    "packaged_sha256": "698d466f2075114685adbfb91c60d95f0e90b79173ee9a93bc74d526b4743d1e"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/stanford_cars.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/stanford_cars.yaml",
+    "original_sha256": "2e5ecf5efc04acfd67152d06a09fddbe737e33869ec9a3df1a4dd87adedc6925",
+    "packaged_sha256": "2e5ecf5efc04acfd67152d06a09fddbe737e33869ec9a3df1a4dd87adedc6925"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/sun397.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/sun397.yaml",
+    "original_sha256": "2e5ecf5efc04acfd67152d06a09fddbe737e33869ec9a3df1a4dd87adedc6925",
+    "packaged_sha256": "2e5ecf5efc04acfd67152d06a09fddbe737e33869ec9a3df1a4dd87adedc6925"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/cross_dataset/ucf101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/cross_dataset/ucf101.yaml",
+    "original_sha256": "dd996e6418475919e8c138046c55a3a0fbda903fec41d5d6237c5e69d393adb7",
+    "packaged_sha256": "dd996e6418475919e8c138046c55a3a0fbda903fec41d5d6237c5e69d393adb7"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/domain_generalization/imagenet.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/domain_generalization/imagenet.yaml",
+    "original_sha256": "87d9996c1230da97983ce100504c9fc8b83b752530a5f7a1ef7b601516a3553b",
+    "packaged_sha256": "87d9996c1230da97983ce100504c9fc8b83b752530a5f7a1ef7b601516a3553b"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/domain_generalization/imagenet_a.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/domain_generalization/imagenet_a.yaml",
+    "original_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee",
+    "packaged_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/domain_generalization/imagenet_r.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/domain_generalization/imagenet_r.yaml",
+    "original_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee",
+    "packaged_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/domain_generalization/imagenet_sketch.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/domain_generalization/imagenet_sketch.yaml",
+    "original_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee",
+    "packaged_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/domain_generalization/imagenetv2.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/domain_generalization/imagenetv2.yaml",
+    "original_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee",
+    "packaged_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/btmri.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/btmri.yaml",
+    "original_sha256": "449a27019ae5be9c0932785f98bdb60042e1c7849156fa8ef40d386798de9d88",
+    "packaged_sha256": "449a27019ae5be9c0932785f98bdb60042e1c7849156fa8ef40d386798de9d88"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/busi.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/busi.yaml",
+    "original_sha256": "03f261249b90176edaf27b8af95516d055567f1989567f7420a629d26f4874ca",
+    "packaged_sha256": "03f261249b90176edaf27b8af95516d055567f1989567f7420a629d26f4874ca"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/caltech101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/caltech101.yaml",
+    "original_sha256": "f1462d8329aa2519dedf6a34c77d929b476ab4069988e76091327c3c70b67bba",
+    "packaged_sha256": "f1462d8329aa2519dedf6a34c77d929b476ab4069988e76091327c3c70b67bba"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/chmnist.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/chmnist.yaml",
+    "original_sha256": "449a27019ae5be9c0932785f98bdb60042e1c7849156fa8ef40d386798de9d88",
+    "packaged_sha256": "449a27019ae5be9c0932785f98bdb60042e1c7849156fa8ef40d386798de9d88"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/covid.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/covid.yaml",
+    "original_sha256": "1c41942d1f816647d0a357f827f6930d775fee03d7435216573cfc69a520fc5d",
+    "packaged_sha256": "1c41942d1f816647d0a357f827f6930d775fee03d7435216573cfc69a520fc5d"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/ctkidney.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/ctkidney.yaml",
+    "original_sha256": "b2fb41506e4e7c39c642e266e9bb0a52cb3eaa19a73f0c4f19189de87dcf8d43",
+    "packaged_sha256": "b2fb41506e4e7c39c642e266e9bb0a52cb3eaa19a73f0c4f19189de87dcf8d43"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/dtd.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/dtd.yaml",
+    "original_sha256": "bb4b9953f0ede28745133675644013cbed2a0a2d89493bd1c5423bc416af5c6a",
+    "packaged_sha256": "bb4b9953f0ede28745133675644013cbed2a0a2d89493bd1c5423bc416af5c6a"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/eurosat.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/eurosat.yaml",
+    "original_sha256": "7256c876ce7c731521cc3d22cdf49912c8a9492ea71a0c74ce011767fe2a2818",
+    "packaged_sha256": "7256c876ce7c731521cc3d22cdf49912c8a9492ea71a0c74ce011767fe2a2818"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/fgvc_aircraft.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/fgvc_aircraft.yaml",
+    "original_sha256": "baa76a6201e6e82e0ca7c6767fec05487c88349afcd366d40c31594f22b8e08f",
+    "packaged_sha256": "baa76a6201e6e82e0ca7c6767fec05487c88349afcd366d40c31594f22b8e08f"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/food101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/food101.yaml",
+    "original_sha256": "c0ce8804dc999ae120343d680e087e1aed3ac3294c2aaf6aa42495bc8df12e57",
+    "packaged_sha256": "c0ce8804dc999ae120343d680e087e1aed3ac3294c2aaf6aa42495bc8df12e57"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/imagenet.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/imagenet.yaml",
+    "original_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee",
+    "packaged_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/kneexray.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/kneexray.yaml",
+    "original_sha256": "7c997a13711758c7dc10c15c52dee34efa156b574adcbddfc01d98f577083256",
+    "packaged_sha256": "7c997a13711758c7dc10c15c52dee34efa156b574adcbddfc01d98f577083256"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/kvasir.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/kvasir.yaml",
+    "original_sha256": "abe084d9c43d83f887336fa1f11fa50533238791fbb1039631fa96f250d31087",
+    "packaged_sha256": "abe084d9c43d83f887336fa1f11fa50533238791fbb1039631fa96f250d31087"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/lungcolon.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/lungcolon.yaml",
+    "original_sha256": "2e1f15b3852a7868d10d6cc866d5d933c564f65f997d8eea5e0fffc6c2d928ae",
+    "packaged_sha256": "2e1f15b3852a7868d10d6cc866d5d933c564f65f997d8eea5e0fffc6c2d928ae"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/octmnist.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/octmnist.yaml",
+    "original_sha256": "7dbf4e591ddd44103e3be2f5cdba228745d8a2894cddcfa5d03b44811017985e",
+    "packaged_sha256": "7dbf4e591ddd44103e3be2f5cdba228745d8a2894cddcfa5d03b44811017985e"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/oxford_flowers.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/oxford_flowers.yaml",
+    "original_sha256": "5032af75df309a692da49fa976070338445ea1b7d04847fd139209dcd7b8cf80",
+    "packaged_sha256": "5032af75df309a692da49fa976070338445ea1b7d04847fd139209dcd7b8cf80"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/oxford_pets.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/oxford_pets.yaml",
+    "original_sha256": "4044baea9b90cbc252057857a9bf46dd3ae2f3cbb198e55a514c535553386087",
+    "packaged_sha256": "4044baea9b90cbc252057857a9bf46dd3ae2f3cbb198e55a514c535553386087"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/retina.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/retina.yaml",
+    "original_sha256": "449a27019ae5be9c0932785f98bdb60042e1c7849156fa8ef40d386798de9d88",
+    "packaged_sha256": "449a27019ae5be9c0932785f98bdb60042e1c7849156fa8ef40d386798de9d88"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/stanford_cars.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/stanford_cars.yaml",
+    "original_sha256": "f1462d8329aa2519dedf6a34c77d929b476ab4069988e76091327c3c70b67bba",
+    "packaged_sha256": "f1462d8329aa2519dedf6a34c77d929b476ab4069988e76091327c3c70b67bba"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/sun397.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/sun397.yaml",
+    "original_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee",
+    "packaged_sha256": "c746bf1a9fb0310a1fd1a07dcad92d9f2898c6e4bdde5839da5fa70c1ee266ee"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/configs/few_shot/ucf101.yaml",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/configs/few_shot/ucf101.yaml",
+    "original_sha256": "df9b579c9a09312e13f27db8d533ec0a2361126aaaec5929c7b30335cb43b255",
+    "packaged_sha256": "df9b579c9a09312e13f27db8d533ec0a2361126aaaec5929c7b30335cb43b255"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/svf_utils/BiomedCLIPHeadAttention.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/svf_utils/BiomedCLIPHeadAttention.py",
+    "original_sha256": "a655a8601f8a845b13108f04a23f70ae5e2c3a7fed5d49f4d252ab3974f5f959",
+    "packaged_sha256": "a655a8601f8a845b13108f04a23f70ae5e2c3a7fed5d49f4d252ab3974f5f959"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/svf_utils/PlainHeadAttention.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/svf_utils/PlainHeadAttention.py",
+    "original_sha256": "af3da95f64f3ad12a1e585e90a222e0ad49f81e4b1e5a3c1cce11dbc625aef24",
+    "packaged_sha256": "af3da95f64f3ad12a1e585e90a222e0ad49f81e4b1e5a3c1cce11dbc625aef24"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/svf_utils/svf_torch.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/svf_utils/svf_torch.py",
+    "original_sha256": "9d7aa0b1986d39beddcab8eb5d046bbb9581b549414210f56b0566023780c115",
+    "packaged_sha256": "9d7aa0b1986d39beddcab8eb5d046bbb9581b549414210f56b0566023780c115"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/svf_utils/utils.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/svf_utils/utils.py",
+    "original_sha256": "5e1c04f29a08ef29dc7fc296677cbfce6ef73e1d2c67ee8a7227dc5a4e737abb",
+    "packaged_sha256": "5e1c04f29a08ef29dc7fc296677cbfce6ef73e1d2c67ee8a7227dc5a4e737abb"
+  },
+  {
+    "path": "reproductions/third_party/CLIP-SVD/train.py",
+    "source": "experiments/clip_svd_lfa_20261108/source/CLIP-SVD/train.py",
+    "original_sha256": "c74925780cacbfdb5cf51b1c2fa5aec05380729ad8d56cbe9b1c2bb8568724e1",
+    "packaged_sha256": "c74925780cacbfdb5cf51b1c2fa5aec05380729ad8d56cbe9b1c2bb8568724e1"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/LICENSE",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/LICENSE",
+    "original_sha256": "92bcf1e961ce7ac07ef07243ff34bb8f228a8e180207b88f0455fd68c248e2e3",
+    "packaged_sha256": "92bcf1e961ce7ac07ef07243ff34bb8f228a8e180207b88f0455fd68c248e2e3"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/README.md",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/README.md",
+    "original_sha256": "bbbf3073463e20a23a9b4111530229a8c3099a52666fbe8ce42f88a89efd20a9",
+    "packaged_sha256": "bbbf3073463e20a23a9b4111530229a8c3099a52666fbe8ce42f88a89efd20a9"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/__init__.py",
+    "original_sha256": "971cf9ec3e61350687d6e570314d7fb3c0157e94fbdb99bb4cfb3238a4ab3a13",
+    "packaged_sha256": "971cf9ec3e61350687d6e570314d7fb3c0157e94fbdb99bb4cfb3238a4ab3a13"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/config/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/config/__init__.py",
+    "original_sha256": "ddbdb024c2567011b3c719374daacc8540f88cc897b2f26294e8cb0a2a687141",
+    "packaged_sha256": "ddbdb024c2567011b3c719374daacc8540f88cc897b2f26294e8cb0a2a687141"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/config/defaults.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/config/defaults.py",
+    "original_sha256": "d1e846ca24c643d262277c3f9fa2a9e78cca40555f83a31dfdbd358b6e3bab70",
+    "packaged_sha256": "d1e846ca24c643d262277c3f9fa2a9e78cca40555f83a31dfdbd358b6e3bab70"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/__init__.py",
+    "original_sha256": "a9db83252d7644cfbf8274de1f59780e3baf1b04c8709e1ae0d96b8e0807f4b7",
+    "packaged_sha256": "a9db83252d7644cfbf8274de1f59780e3baf1b04c8709e1ae0d96b8e0807f4b7"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/data_manager.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/data_manager.py",
+    "original_sha256": "a58ca28d8a5c20ee30753aa893fd9eceabbcf275a9894a09297f0ad871356ff7",
+    "packaged_sha256": "a58ca28d8a5c20ee30753aa893fd9eceabbcf275a9894a09297f0ad871356ff7"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/__init__.py",
+    "original_sha256": "f451f85d8162af5b0e94eef0108c39d2f6da24129070d88955fd15d6c72cc2bb",
+    "packaged_sha256": "f451f85d8162af5b0e94eef0108c39d2f6da24129070d88955fd15d6c72cc2bb"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/base_dataset.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/base_dataset.py",
+    "original_sha256": "aeaf26e85720286a920a0a95c905db7e1ac8cb6c785cb4789c2f13ec47dace65",
+    "packaged_sha256": "aeaf26e85720286a920a0a95c905db7e1ac8cb6c785cb4789c2f13ec47dace65"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/build.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/build.py",
+    "original_sha256": "ae96d1e216926ebdac6f8569e281972bf17bafdd311eb0791d1626a9b078a3b9",
+    "packaged_sha256": "ae96d1e216926ebdac6f8569e281972bf17bafdd311eb0791d1626a9b078a3b9"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/da/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/da/__init__.py",
+    "original_sha256": "36047cec8f245ddcb1646e9367b6fef221334d8afcb2cd6505c8190dc52322e5",
+    "packaged_sha256": "36047cec8f245ddcb1646e9367b6fef221334d8afcb2cd6505c8190dc52322e5"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/da/cifarstl.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/da/cifarstl.py",
+    "original_sha256": "10a26727f2c8a801571abf14ba95d180409e0b5c17f4a954e68f4b7e5831a143",
+    "packaged_sha256": "10a26727f2c8a801571abf14ba95d180409e0b5c17f4a954e68f4b7e5831a143"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/da/digit5.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/da/digit5.py",
+    "original_sha256": "e885d5b624f3d396b95957d493ffe76f1fc33f08589ad41bf58b1ec602b1a62a",
+    "packaged_sha256": "e885d5b624f3d396b95957d493ffe76f1fc33f08589ad41bf58b1ec602b1a62a"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/da/domainnet.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/da/domainnet.py",
+    "original_sha256": "011db8795b246f3c3db0e6b99afe546cf41ef4076c8556a6aea7f8c2ffc58219",
+    "packaged_sha256": "011db8795b246f3c3db0e6b99afe546cf41ef4076c8556a6aea7f8c2ffc58219"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/da/mini_domainnet.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/da/mini_domainnet.py",
+    "original_sha256": "935c9a4ec893dde9198550cd9f5b38bdf6c8aa636838d24f67f5e35da24a0d67",
+    "packaged_sha256": "935c9a4ec893dde9198550cd9f5b38bdf6c8aa636838d24f67f5e35da24a0d67"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/da/office31.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/da/office31.py",
+    "original_sha256": "703c56009852384c0c061d2c9e68fa0fbf280563b23764842d394ebc7994880a",
+    "packaged_sha256": "703c56009852384c0c061d2c9e68fa0fbf280563b23764842d394ebc7994880a"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/da/office_home.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/da/office_home.py",
+    "original_sha256": "69a02a045b56209878754132e3ca310d3f8703d9ebbd31c10f93c304ce665965",
+    "packaged_sha256": "69a02a045b56209878754132e3ca310d3f8703d9ebbd31c10f93c304ce665965"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/da/visda17.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/da/visda17.py",
+    "original_sha256": "5874affa39ef911073b9727817af75b37e3caab84d1a3f930e13c71e3b0d70ee",
+    "packaged_sha256": "5874affa39ef911073b9727817af75b37e3caab84d1a3f930e13c71e3b0d70ee"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/__init__.py",
+    "original_sha256": "1f78e98ce94af2c8e8b768cad51232a701b2983026744e91af54051e4296d93b",
+    "packaged_sha256": "1f78e98ce94af2c8e8b768cad51232a701b2983026744e91af54051e4296d93b"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/cifar_c.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/cifar_c.py",
+    "original_sha256": "58b23e1011fdcb8056e95b56a99e3edc151918abf508957f8470c23b3a1f6f37",
+    "packaged_sha256": "58b23e1011fdcb8056e95b56a99e3edc151918abf508957f8470c23b3a1f6f37"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/digit_single.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/digit_single.py",
+    "original_sha256": "069cca5ebb9f12d607edef2f26bcacb1c613a2a50bdffffff26e4aac55c54d7a",
+    "packaged_sha256": "069cca5ebb9f12d607edef2f26bcacb1c613a2a50bdffffff26e4aac55c54d7a"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/digits_dg.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/digits_dg.py",
+    "original_sha256": "26f4fef79c4630f6441c4986bbd8084c34182bd6db5879f910c8fe050cdd1c5d",
+    "packaged_sha256": "26f4fef79c4630f6441c4986bbd8084c34182bd6db5879f910c8fe050cdd1c5d"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/office_home_dg.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/office_home_dg.py",
+    "original_sha256": "5237d18f1b5121091352add3cad65c2fe044540b78586abafeea69d1703ab44d",
+    "packaged_sha256": "5237d18f1b5121091352add3cad65c2fe044540b78586abafeea69d1703ab44d"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/pacs.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/pacs.py",
+    "original_sha256": "a7cc0f10c720098f8a3b29379a6d38801fe294f4d06f43fb1b453fbcbdc94b1d",
+    "packaged_sha256": "a7cc0f10c720098f8a3b29379a6d38801fe294f4d06f43fb1b453fbcbdc94b1d"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/vlcs.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/vlcs.py",
+    "original_sha256": "fba407f76aa656741d041717508d06ec2e738eea3245f446be8641a71e173b6b",
+    "packaged_sha256": "fba407f76aa656741d041717508d06ec2e738eea3245f446be8641a71e173b6b"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/wilds/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/wilds/__init__.py",
+    "original_sha256": "6b3d97244748ec9ef278f5d6f617b4fcc24d380feda828a080a9b9dd879b2af4",
+    "packaged_sha256": "6b3d97244748ec9ef278f5d6f617b4fcc24d380feda828a080a9b9dd879b2af4"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/wilds/camelyon17.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/wilds/camelyon17.py",
+    "original_sha256": "1989d5879f64ac1be0110bc12acac7660648cd6fc9c4fd1f06555de97bd630c2",
+    "packaged_sha256": "1989d5879f64ac1be0110bc12acac7660648cd6fc9c4fd1f06555de97bd630c2"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/wilds/fmow.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/wilds/fmow.py",
+    "original_sha256": "3bf9e5e0c3a18b9b3179cb5f9e9d2013172894a66599457a3398f467274edddb",
+    "packaged_sha256": "3bf9e5e0c3a18b9b3179cb5f9e9d2013172894a66599457a3398f467274edddb"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/wilds/iwildcam.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/wilds/iwildcam.py",
+    "original_sha256": "9e3a85ce859dc16bd2bda07e31d631f65ee241f9f674a3d5af15bb83fa84deb5",
+    "packaged_sha256": "9e3a85ce859dc16bd2bda07e31d631f65ee241f9f674a3d5af15bb83fa84deb5"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/dg/wilds/wilds_base.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/dg/wilds/wilds_base.py",
+    "original_sha256": "0f1c3e7f6430107cee97f0a922fa220d533a6f5f3547d7232830035f8a00f3a7",
+    "packaged_sha256": "0f1c3e7f6430107cee97f0a922fa220d533a6f5f3547d7232830035f8a00f3a7"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/ssl/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/ssl/__init__.py",
+    "original_sha256": "ee91948848387da87970181695025a7d3a29d15caa7f3f1c58a83ef86e9a8c30",
+    "packaged_sha256": "ee91948848387da87970181695025a7d3a29d15caa7f3f1c58a83ef86e9a8c30"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/ssl/cifar.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/ssl/cifar.py",
+    "original_sha256": "191e2f957608182e065e884f28e801e32fa66c9e79aabe6ab9845427ee54e27f",
+    "packaged_sha256": "191e2f957608182e065e884f28e801e32fa66c9e79aabe6ab9845427ee54e27f"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/ssl/stl10.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/ssl/stl10.py",
+    "original_sha256": "b8f2f2bbf678f6b527bfc5018d91994409bf9b244f973a69c457fd3cced6b437",
+    "packaged_sha256": "b8f2f2bbf678f6b527bfc5018d91994409bf9b244f973a69c457fd3cced6b437"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/datasets/ssl/svhn.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/datasets/ssl/svhn.py",
+    "original_sha256": "bd6ff6baad826e8fe43d14d77dc8180dd6fb5d7f254eba0d3aa44a4badbf3465",
+    "packaged_sha256": "bd6ff6baad826e8fe43d14d77dc8180dd6fb5d7f254eba0d3aa44a4badbf3465"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/samplers.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/samplers.py",
+    "original_sha256": "06bd592ca2e52b59d5f68bcbb5a987e81f7d3959ea638e5dae2211583326f269",
+    "packaged_sha256": "06bd592ca2e52b59d5f68bcbb5a987e81f7d3959ea638e5dae2211583326f269"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/transforms/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/transforms/__init__.py",
+    "original_sha256": "a0ffe5c9cedb2804e3fc3389a4e20b5b041b467ae0d3c28bd426aee48ecf0aa4",
+    "packaged_sha256": "a0ffe5c9cedb2804e3fc3389a4e20b5b041b467ae0d3c28bd426aee48ecf0aa4"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/transforms/autoaugment.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/transforms/autoaugment.py",
+    "original_sha256": "0ecbff1244396c8a944139a98cdf677c6dea0fd254565c9a047c7a72707963b4",
+    "packaged_sha256": "0ecbff1244396c8a944139a98cdf677c6dea0fd254565c9a047c7a72707963b4"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/transforms/randaugment.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/transforms/randaugment.py",
+    "original_sha256": "d98e106911803e39522f6efb35a8c1f83fa37c895328a1e094edbf39359dd1ce",
+    "packaged_sha256": "d98e106911803e39522f6efb35a8c1f83fa37c895328a1e094edbf39359dd1ce"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/data/transforms/transforms.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/data/transforms/transforms.py",
+    "original_sha256": "8f1e30dad741aca3aeffab7155a59ea257757fb4625bf7e5e48537e293fa435e",
+    "packaged_sha256": "8f1e30dad741aca3aeffab7155a59ea257757fb4625bf7e5e48537e293fa435e"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/__init__.py",
+    "original_sha256": "91eb87dab342bfdecae552699606c677f1c7f991f4dc473f688585ab1767b4e2",
+    "packaged_sha256": "91eb87dab342bfdecae552699606c677f1c7f991f4dc473f688585ab1767b4e2"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/build.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/build.py",
+    "original_sha256": "c6e9aa7dc2b93d45d62c968119ce0cc166013fbc6d17f1f6f25f678a3ee1839b",
+    "packaged_sha256": "c6e9aa7dc2b93d45d62c968119ce0cc166013fbc6d17f1f6f25f678a3ee1839b"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/__init__.py",
+    "original_sha256": "bb84267cd2281ae66abc34450648e5e7c49a8e2f3e4aac1809ddaa0a8bd9fa00",
+    "packaged_sha256": "bb84267cd2281ae66abc34450648e5e7c49a8e2f3e4aac1809ddaa0a8bd9fa00"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/adabn.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/adabn.py",
+    "original_sha256": "b17318ee97a4ac378b9018d47fd5e54743bd9d435f859b75514c7c6f59c4e981",
+    "packaged_sha256": "b17318ee97a4ac378b9018d47fd5e54743bd9d435f859b75514c7c6f59c4e981"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/adda.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/adda.py",
+    "original_sha256": "5963ea37980c6b0902dbb24bae88f6575b0badc53db24dc86b0bf612e5fb2c63",
+    "packaged_sha256": "5963ea37980c6b0902dbb24bae88f6575b0badc53db24dc86b0bf612e5fb2c63"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/cdac.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/cdac.py",
+    "original_sha256": "3240a9c1403409ab6fe2586211192544c89a648dcc6e753bb8497185c21a11ef",
+    "packaged_sha256": "3240a9c1403409ab6fe2586211192544c89a648dcc6e753bb8497185c21a11ef"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/dael.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/dael.py",
+    "original_sha256": "bcc653aaaf46176c118ae36a03e4b48979e4c649fecca9be22b52db0eb7de62c",
+    "packaged_sha256": "bcc653aaaf46176c118ae36a03e4b48979e4c649fecca9be22b52db0eb7de62c"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/dann.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/dann.py",
+    "original_sha256": "82086da7c577cc9455879c21a420a30f07bfd6dc312456d53614afbd5cc68c59",
+    "packaged_sha256": "82086da7c577cc9455879c21a420a30f07bfd6dc312456d53614afbd5cc68c59"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/m3sda.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/m3sda.py",
+    "original_sha256": "6ac6e245501170d28917a7d856c084cc5f50a9900243770f5f7516681b0c6363",
+    "packaged_sha256": "6ac6e245501170d28917a7d856c084cc5f50a9900243770f5f7516681b0c6363"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/mcd.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/mcd.py",
+    "original_sha256": "9e5e07b634c8ae8186b97f33b536b6386679b668a48ccba4dd947683f81194da",
+    "packaged_sha256": "9e5e07b634c8ae8186b97f33b536b6386679b668a48ccba4dd947683f81194da"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/mme.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/mme.py",
+    "original_sha256": "cc0cd3e39d70e541eec4e32f87d58fe29e30cfa9ef2efc73028448f3b8d0a3c4",
+    "packaged_sha256": "cc0cd3e39d70e541eec4e32f87d58fe29e30cfa9ef2efc73028448f3b8d0a3c4"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/se.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/se.py",
+    "original_sha256": "d6fdda904c99ad2472844c0807d18b4936d68da94ce7a7767fc58388f810a4f4",
+    "packaged_sha256": "d6fdda904c99ad2472844c0807d18b4936d68da94ce7a7767fc58388f810a4f4"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/da/source_only.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/da/source_only.py",
+    "original_sha256": "2b79b8ca5e464a1532caa58c9640a1110a5e23dd4d79aca36848996376a88dfc",
+    "packaged_sha256": "2b79b8ca5e464a1532caa58c9640a1110a5e23dd4d79aca36848996376a88dfc"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/dg/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/dg/__init__.py",
+    "original_sha256": "ed5355cae2794f7beb4fc26a274bc80e90b56557eae01d3cc399627479ca2ea1",
+    "packaged_sha256": "ed5355cae2794f7beb4fc26a274bc80e90b56557eae01d3cc399627479ca2ea1"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/dg/crossgrad.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/dg/crossgrad.py",
+    "original_sha256": "55771ce981fd8bb12629fe52a9a39e30d96d588552ce2558c90eec6f6e83f712",
+    "packaged_sha256": "55771ce981fd8bb12629fe52a9a39e30d96d588552ce2558c90eec6f6e83f712"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/dg/daeldg.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/dg/daeldg.py",
+    "original_sha256": "d5390bbdcd8d1a61223ec8cb20e146d189ab506f74b41bc4c0ff839764d76309",
+    "packaged_sha256": "d5390bbdcd8d1a61223ec8cb20e146d189ab506f74b41bc4c0ff839764d76309"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/dg/ddaig.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/dg/ddaig.py",
+    "original_sha256": "d6a1b07732b705db91fef2b578e24d7922c40d5a5dbd7df962ccb5d8a663560f",
+    "packaged_sha256": "d6a1b07732b705db91fef2b578e24d7922c40d5a5dbd7df962ccb5d8a663560f"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/dg/domain_mix.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/dg/domain_mix.py",
+    "original_sha256": "3b3956e6c91237040f3d8f4d4f17ce0ca590bb5a0f4ee7d78404b0856315e3cf",
+    "packaged_sha256": "3b3956e6c91237040f3d8f4d4f17ce0ca590bb5a0f4ee7d78404b0856315e3cf"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/dg/vanilla.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/dg/vanilla.py",
+    "original_sha256": "f385c1282136c9779eda53a0a1c102449f81f0446218bd96c456a170a18e813f",
+    "packaged_sha256": "f385c1282136c9779eda53a0a1c102449f81f0446218bd96c456a170a18e813f"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/ssl/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/ssl/__init__.py",
+    "original_sha256": "015d3582a1b0cd68c17a73d1480865fe0248135454d5e21bcb0cd6d374a73fc1",
+    "packaged_sha256": "015d3582a1b0cd68c17a73d1480865fe0248135454d5e21bcb0cd6d374a73fc1"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/ssl/entmin.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/ssl/entmin.py",
+    "original_sha256": "3d142862eb432afe0653766d35e450c7825223fdc47b6619c647cd834c474691",
+    "packaged_sha256": "3d142862eb432afe0653766d35e450c7825223fdc47b6619c647cd834c474691"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/ssl/fixmatch.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/ssl/fixmatch.py",
+    "original_sha256": "4cf65f35847958bc465a2e365c0a81e9f59b685de6f025afcd762effab8a755b",
+    "packaged_sha256": "4cf65f35847958bc465a2e365c0a81e9f59b685de6f025afcd762effab8a755b"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/ssl/mean_teacher.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/ssl/mean_teacher.py",
+    "original_sha256": "cd6885f3d05e80195af44feef29dd8cadb629285604fc8ba5e6eeaebd3666bdd",
+    "packaged_sha256": "cd6885f3d05e80195af44feef29dd8cadb629285604fc8ba5e6eeaebd3666bdd"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/ssl/mixmatch.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/ssl/mixmatch.py",
+    "original_sha256": "9a114aff2e5847ac6e68fcdb4cee7d9b956a481a8720dc495015d726a8ac2328",
+    "packaged_sha256": "9a114aff2e5847ac6e68fcdb4cee7d9b956a481a8720dc495015d726a8ac2328"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/ssl/sup_baseline.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/ssl/sup_baseline.py",
+    "original_sha256": "e05224c352f8eda45d6402c9e13fd056ce1f759493154b98376107b159221b8f",
+    "packaged_sha256": "e05224c352f8eda45d6402c9e13fd056ce1f759493154b98376107b159221b8f"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/engine/trainer.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/engine/trainer.py",
+    "original_sha256": "b058571d2c62423907f040c210206ba49532eabece64c865c35bb24ef23b5750",
+    "packaged_sha256": "b058571d2c62423907f040c210206ba49532eabece64c865c35bb24ef23b5750"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/evaluation/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/evaluation/__init__.py",
+    "original_sha256": "877d8f5762fa50d3c2394c5c0752e8e3fd78c65fa1f5b0acc9de36c0e7fa3642",
+    "packaged_sha256": "877d8f5762fa50d3c2394c5c0752e8e3fd78c65fa1f5b0acc9de36c0e7fa3642"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/evaluation/build.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/evaluation/build.py",
+    "original_sha256": "b0030da809990b5a42b1b4c0fd6eda564ed17f856ac04d83d7dd93fb512e4aed",
+    "packaged_sha256": "b0030da809990b5a42b1b4c0fd6eda564ed17f856ac04d83d7dd93fb512e4aed"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/evaluation/evaluator.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/evaluation/evaluator.py",
+    "original_sha256": "2777f11becfb23f97fd4b1b6552b5f8bf243e20fbd0463b5fd277dd4dd3a01eb",
+    "packaged_sha256": "2777f11becfb23f97fd4b1b6552b5f8bf243e20fbd0463b5fd277dd4dd3a01eb"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/metrics/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/metrics/__init__.py",
+    "original_sha256": "aab20acedce5d9e1b370a28b3dc43c4a320685b996c3a79304900c0c80f27385",
+    "packaged_sha256": "aab20acedce5d9e1b370a28b3dc43c4a320685b996c3a79304900c0c80f27385"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/metrics/accuracy.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/metrics/accuracy.py",
+    "original_sha256": "1826ef2dde1ed20c1674ef40d5d6f5a5475faae7eeea9da3aff8190bfb450441",
+    "packaged_sha256": "1826ef2dde1ed20c1674ef40d5d6f5a5475faae7eeea9da3aff8190bfb450441"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/metrics/distance.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/metrics/distance.py",
+    "original_sha256": "0b53c3e95ab9c02d7eaf6c780311c1cfd8a64e5017ab762c77e832b9cc2a3371",
+    "packaged_sha256": "0b53c3e95ab9c02d7eaf6c780311c1cfd8a64e5017ab762c77e832b9cc2a3371"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/__init__.py",
+    "original_sha256": "9135c4492d32016444082a31714529ff392800ef4f2313042cf803b8b304ea0f",
+    "packaged_sha256": "9135c4492d32016444082a31714529ff392800ef4f2313042cf803b8b304ea0f"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/__init__.py",
+    "original_sha256": "a6fca6d2b4aa44c2c35ed47cba5f5f3c47314ea4c8f07288c05f95530ed98282",
+    "packaged_sha256": "a6fca6d2b4aa44c2c35ed47cba5f5f3c47314ea4c8f07288c05f95530ed98282"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/alexnet.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/alexnet.py",
+    "original_sha256": "54095dd19ac913092fb51b7171892ec1c99040a6631411eacc9ce196bfd176ab",
+    "packaged_sha256": "54095dd19ac913092fb51b7171892ec1c99040a6631411eacc9ce196bfd176ab"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/backbone.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/backbone.py",
+    "original_sha256": "800fd64f3ebc3d37f3721b4f62dfdaf1e8472bdd036c0dff8255bfb2fe4611d9",
+    "packaged_sha256": "800fd64f3ebc3d37f3721b4f62dfdaf1e8472bdd036c0dff8255bfb2fe4611d9"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/build.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/build.py",
+    "original_sha256": "ecc84da802b2326dfabb27dbe8007635c24d63bedace334524ad821a576247d7",
+    "packaged_sha256": "ecc84da802b2326dfabb27dbe8007635c24d63bedace334524ad821a576247d7"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/cnn_digit5_m3sda.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/cnn_digit5_m3sda.py",
+    "original_sha256": "ce7dd5fa49c90b6da47473ab2d0de47d96e51c1ab14ca8ab874bf6129ab67c2a",
+    "packaged_sha256": "ce7dd5fa49c90b6da47473ab2d0de47d96e51c1ab14ca8ab874bf6129ab67c2a"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/cnn_digitsdg.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/cnn_digitsdg.py",
+    "original_sha256": "b553ab390fc907f79616a1c88ff9c5bca08458a0c333fffa2a04ce07283e9fb7",
+    "packaged_sha256": "b553ab390fc907f79616a1c88ff9c5bca08458a0c333fffa2a04ce07283e9fb7"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/cnn_digitsingle.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/cnn_digitsingle.py",
+    "original_sha256": "39d6ae34c7459115861bfd2672e0b957d332a414d4c4e1f9266e8674d62a8ca4",
+    "packaged_sha256": "39d6ae34c7459115861bfd2672e0b957d332a414d4c4e1f9266e8674d62a8ca4"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/efficientnet/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/efficientnet/__init__.py",
+    "original_sha256": "98e9d7b401d60c93dc60d1f3df8f03eb73616e592b8e9e3404429f9ad6011d00",
+    "packaged_sha256": "98e9d7b401d60c93dc60d1f3df8f03eb73616e592b8e9e3404429f9ad6011d00"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/efficientnet/model.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/efficientnet/model.py",
+    "original_sha256": "fdb021b462b74b457d4d01dd74924ea61d8402a112c79544358278ca438f48cf",
+    "packaged_sha256": "fdb021b462b74b457d4d01dd74924ea61d8402a112c79544358278ca438f48cf"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/efficientnet/utils.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/efficientnet/utils.py",
+    "original_sha256": "6afe3dc185afaba007139533699b3f9e4f32413935d255ad169f2000c9c10664",
+    "packaged_sha256": "6afe3dc185afaba007139533699b3f9e4f32413935d255ad169f2000c9c10664"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/preact_resnet18.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/preact_resnet18.py",
+    "original_sha256": "3a51de5794915f04dd737e26c61df3168477b6083141eeff574321408bc2e892",
+    "packaged_sha256": "3a51de5794915f04dd737e26c61df3168477b6083141eeff574321408bc2e892"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/resnet.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/resnet.py",
+    "original_sha256": "57007e21cd26e2961b1707942d4224f23aed34d5e67b0b89499bfeb08e0172af",
+    "packaged_sha256": "57007e21cd26e2961b1707942d4224f23aed34d5e67b0b89499bfeb08e0172af"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/resnet_dynamic.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/resnet_dynamic.py",
+    "original_sha256": "93713b225707365e90e9497096cee7ef095fcd86dac8b2b31f6c7081c082a06f",
+    "packaged_sha256": "93713b225707365e90e9497096cee7ef095fcd86dac8b2b31f6c7081c082a06f"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/vgg.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/vgg.py",
+    "original_sha256": "c81278a47eaac1921589b9560893df8ad08df0989894a7d21814cc9ff4f2e0df",
+    "packaged_sha256": "c81278a47eaac1921589b9560893df8ad08df0989894a7d21814cc9ff4f2e0df"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/backbone/wide_resnet.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/backbone/wide_resnet.py",
+    "original_sha256": "cfa281849d9938a551e2032fadc02510ce7f64a929cc8b0e950bc1cc8d1587dd",
+    "packaged_sha256": "cfa281849d9938a551e2032fadc02510ce7f64a929cc8b0e950bc1cc8d1587dd"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/head/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/head/__init__.py",
+    "original_sha256": "90db749ad572ffe67ab499f1cd05348ab51f8ba7080e1491dc6c91661095ad64",
+    "packaged_sha256": "90db749ad572ffe67ab499f1cd05348ab51f8ba7080e1491dc6c91661095ad64"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/head/build.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/head/build.py",
+    "original_sha256": "d569803004150db4ae01aee23aa02a3f1d55aa3fc2fea2ea0ff6d86dd9fd6259",
+    "packaged_sha256": "d569803004150db4ae01aee23aa02a3f1d55aa3fc2fea2ea0ff6d86dd9fd6259"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/head/mlp.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/head/mlp.py",
+    "original_sha256": "8914f18629ba2e51b0b5a6b701cedfb90a8285901cf534d81fe252c040c203e9",
+    "packaged_sha256": "8914f18629ba2e51b0b5a6b701cedfb90a8285901cf534d81fe252c040c203e9"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/network/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/network/__init__.py",
+    "original_sha256": "8d0bfc958c4d5d2d3c737badd0e801b94173887b75b7f2a580cde0b8d0dffdd3",
+    "packaged_sha256": "8d0bfc958c4d5d2d3c737badd0e801b94173887b75b7f2a580cde0b8d0dffdd3"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/network/build.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/network/build.py",
+    "original_sha256": "7260aacd16bb4b9f04dd928c892783f6f24f1180b40cd177ca0ac8ea8b5a517c",
+    "packaged_sha256": "7260aacd16bb4b9f04dd928c892783f6f24f1180b40cd177ca0ac8ea8b5a517c"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/network/ddaig_fcn.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/network/ddaig_fcn.py",
+    "original_sha256": "bb04c6719301cca7833b8096499a969d15d5c44740b1ddb8038deb9693a48b18",
+    "packaged_sha256": "bb04c6719301cca7833b8096499a969d15d5c44740b1ddb8038deb9693a48b18"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/__init__.py",
+    "original_sha256": "15e84588c09fcd3e6d9decc2e0983644284e675216703ad3cfa55abecef8ea4e",
+    "packaged_sha256": "15e84588c09fcd3e6d9decc2e0983644284e675216703ad3cfa55abecef8ea4e"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/attention.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/attention.py",
+    "original_sha256": "fefd9eedcb4a65cfbfd3a3cc764ea67c9f4cf22818ff89f7c241e35e961833db",
+    "packaged_sha256": "fefd9eedcb4a65cfbfd3a3cc764ea67c9f4cf22818ff89f7c241e35e961833db"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/conv.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/conv.py",
+    "original_sha256": "753d90364239bbd557f4336932f34484e3e04bca45cb3a6f286b1a19808ff524",
+    "packaged_sha256": "753d90364239bbd557f4336932f34484e3e04bca45cb3a6f286b1a19808ff524"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/cross_entropy.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/cross_entropy.py",
+    "original_sha256": "dffbe6ecad5030450f000f123f7666f6a85eb28e020e68e19fb1c8f923005ee6",
+    "packaged_sha256": "dffbe6ecad5030450f000f123f7666f6a85eb28e020e68e19fb1c8f923005ee6"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/dsbn.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/dsbn.py",
+    "original_sha256": "b27d26c24610689fbf24e9ad9628b8d3485546922d1d6599f974d1ee39173bee",
+    "packaged_sha256": "b27d26c24610689fbf24e9ad9628b8d3485546922d1d6599f974d1ee39173bee"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/efdmix.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/efdmix.py",
+    "original_sha256": "fd686d6cd420abf230f665ef185c33c11a5ba544b01b837c6c8bb5cce8ebe2cb",
+    "packaged_sha256": "fd686d6cd420abf230f665ef185c33c11a5ba544b01b837c6c8bb5cce8ebe2cb"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/mixstyle.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/mixstyle.py",
+    "original_sha256": "56279a46bfa28bf490face795ee446d06348179b1790f2910e8682dbd9980e5c",
+    "packaged_sha256": "56279a46bfa28bf490face795ee446d06348179b1790f2910e8682dbd9980e5c"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/mixup.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/mixup.py",
+    "original_sha256": "0910aa17958c481220ab759c5bb7594008da4f5f6fb870e16655154d4edcf2c7",
+    "packaged_sha256": "0910aa17958c481220ab759c5bb7594008da4f5f6fb870e16655154d4edcf2c7"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/mmd.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/mmd.py",
+    "original_sha256": "8a1631f9f61966cdbdd6f76ebb6edde15e6ca19de660f7ac0c4e98b19f8045e8",
+    "packaged_sha256": "8a1631f9f61966cdbdd6f76ebb6edde15e6ca19de660f7ac0c4e98b19f8045e8"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/optimal_transport.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/optimal_transport.py",
+    "original_sha256": "9a5e3fe1c45dce603319e8744b8b1a643b07691688e82d8ad937de40420f032c",
+    "packaged_sha256": "9a5e3fe1c45dce603319e8744b8b1a643b07691688e82d8ad937de40420f032c"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/reverse_grad.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/reverse_grad.py",
+    "original_sha256": "91cc7a68fb7117a3d726708f685861cd7997a41bb018a0a6d98c6cecaf060d87",
+    "packaged_sha256": "91cc7a68fb7117a3d726708f685861cd7997a41bb018a0a6d98c6cecaf060d87"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/sequential2.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/sequential2.py",
+    "original_sha256": "7446ad88522611a0fb097eeda352fb54035e17c72b98b44e4697785c94fe767a",
+    "packaged_sha256": "7446ad88522611a0fb097eeda352fb54035e17c72b98b44e4697785c94fe767a"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/transnorm.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/transnorm.py",
+    "original_sha256": "a1ae7f72e3bdfa956c57c79c4ba3d229940d1cd825819f9481033200712f7d2c",
+    "packaged_sha256": "a1ae7f72e3bdfa956c57c79c4ba3d229940d1cd825819f9481033200712f7d2c"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/modeling/ops/utils.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/modeling/ops/utils.py",
+    "original_sha256": "1d12c731451d762ff1cdb47084d6b29f802facd81166b5a74a49112047667766",
+    "packaged_sha256": "1d12c731451d762ff1cdb47084d6b29f802facd81166b5a74a49112047667766"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/optim/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/optim/__init__.py",
+    "original_sha256": "3f83afa74e14d5eec9ad10b510ffc955d8ce54f2fcd8a45f479eb0cd5372c474",
+    "packaged_sha256": "3f83afa74e14d5eec9ad10b510ffc955d8ce54f2fcd8a45f479eb0cd5372c474"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/optim/lr_scheduler.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/optim/lr_scheduler.py",
+    "original_sha256": "50e0212a3e8c8734fa0c7c73334a09e419d37cf70e4f0ca984bc0f873089925d",
+    "packaged_sha256": "50e0212a3e8c8734fa0c7c73334a09e419d37cf70e4f0ca984bc0f873089925d"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/optim/optimizer.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/optim/optimizer.py",
+    "original_sha256": "c5c411a0e1a001afa9646587811ecea36772e86e8162e97826285ee60b5dd8a4",
+    "packaged_sha256": "c5c411a0e1a001afa9646587811ecea36772e86e8162e97826285ee60b5dd8a4"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/optim/radam.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/optim/radam.py",
+    "original_sha256": "b7197851cabe700ce024453a9602dcb498538a4c13d6e55b03cbdf6bbd9af0d4",
+    "packaged_sha256": "b7197851cabe700ce024453a9602dcb498538a4c13d6e55b03cbdf6bbd9af0d4"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/utils/__init__.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/utils/__init__.py",
+    "original_sha256": "011968995da796bf0e1aae8c4f36c4e4f1c1762fe22a5b22f82c6a1fcb5e4f4a",
+    "packaged_sha256": "011968995da796bf0e1aae8c4f36c4e4f1c1762fe22a5b22f82c6a1fcb5e4f4a"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/utils/logger.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/utils/logger.py",
+    "original_sha256": "982b4acdbcd25e3bf5d8454f7dafb75b329140b92f81bac9f9c2fb94357f37c7",
+    "packaged_sha256": "982b4acdbcd25e3bf5d8454f7dafb75b329140b92f81bac9f9c2fb94357f37c7"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/utils/meters.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/utils/meters.py",
+    "original_sha256": "d41b318ed0a109d59be3f344533e6121059dbb87143782b32e2ef20dec2aa5a9",
+    "packaged_sha256": "d41b318ed0a109d59be3f344533e6121059dbb87143782b32e2ef20dec2aa5a9"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/utils/registry.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/utils/registry.py",
+    "original_sha256": "531c83ee95fd3b80f0f375291e9423262f8f7b2d055567a70e2b25d1d632bb2f",
+    "packaged_sha256": "531c83ee95fd3b80f0f375291e9423262f8f7b2d055567a70e2b25d1d632bb2f"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/utils/tools.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/utils/tools.py",
+    "original_sha256": "684431d32016e998ad3d628e561cf2500c8d69572278d04efd81844683fe644f",
+    "packaged_sha256": "684431d32016e998ad3d628e561cf2500c8d69572278d04efd81844683fe644f"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/dassl/utils/torchtools.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/dassl/utils/torchtools.py",
+    "original_sha256": "8e65ddd145950121ff3e9427d414d801c0c15aaf50b2612cd41069c53b2cd8c9",
+    "packaged_sha256": "8e65ddd145950121ff3e9427d414d801c0c15aaf50b2612cd41069c53b2cd8c9"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/requirements.txt",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/requirements.txt",
+    "original_sha256": "ac382438ac8c0051d57fc9f0462785fc1dc63f0edae356745cb530110be0132d",
+    "packaged_sha256": "ac382438ac8c0051d57fc9f0462785fc1dc63f0edae356745cb530110be0132d"
+  },
+  {
+    "path": "reproductions/third_party/Dassl.pytorch/setup.py",
+    "source": "experiments/lfa_matched_support_20261105/source/Dassl.pytorch/setup.py",
+    "original_sha256": "77b327e2d5d4ab77798f2bc6588162c5621c51690e5dab20768a69788f6a8dc2",
+    "packaged_sha256": "77b327e2d5d4ab77798f2bc6588162c5621c51690e5dab20768a69788f6a8dc2"
+  },
+  {
+    "path": "reproductions/shared/native.py",
+    "source": "experiments/lfa_matched_support_20261105/tools/run_one.py",
+    "original_sha256": "bfc3e3a3ef58b9fa7cfbadfd74485f0295f2e0c27674cc844b21b23e83295f71",
+    "packaged_sha256": "06df4694c13fc913224a0690a22ee7b7b44873126dc43a8f56cbfbec3e3ab3c6"
+  },
+  {
+    "path": "reproductions/prolip/common.py",
+    "source": "experiments/prolip_plus_lfa_20261106/tools/common.py",
+    "original_sha256": "696ce0733d38ec1bf90aaa389cee7bb019c254941758e37cfa1a76067bd2678b",
+    "packaged_sha256": "5504c319fc246abc3f4d2231dc066846a905cc13ca1a3496ab8b9fc0db1011fd"
+  },
+  {
+    "path": "reproductions/prolip/train_lfa.py",
+    "source": "experiments/prolip_plus_lfa_20261106/tools/train_group.py",
+    "original_sha256": "b2d0d62d8f3bd25db8aaecf7165d8f7d2bba31819cb1c19ced8dc0b7eb180af4",
+    "packaged_sha256": "8c5cc25e5b31ba417ba09ab7b916a42a78122c7abb02a39bf4cb3c4f7a45f65a"
+  },
+  {
+    "path": "reproductions/prolip/train.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/tools/run_one.py",
+    "original_sha256": "c5c080c23f8558ea4057a6a000e2de65d5b2951762ae22811d3ed0540c8db777",
+    "packaged_sha256": "5ac0485f0ab42c0e964f11560f53a9bdcc89e44ec18fc0ae5388bd196a8c0b3c"
+  },
+  {
+    "path": "reproductions/prolip/train_lr_average.py",
+    "source": "experiments/prolip_lfa_baseline_20261104/tools/run_lr_average.py",
+    "original_sha256": "405762281c9271c42177ea3bbdd2a91633860ca4a9b53ced53803badb05f764f",
+    "packaged_sha256": "c3b522031400e6f1435ec023fc506c76c62f7843e15489505736158b0f6a6210"
+  },
+  {
+    "path": "reproductions/shared/group.py",
+    "source": "experiments/toga_ab_cliplora_20261107/tools/common.py",
+    "original_sha256": "d2ce1441c2740df3ca3a4d4e0fbc0a39ad02f6b48e92a3b7e4f0b6c294c7a128",
+    "packaged_sha256": "a67bb233264b3288ef8bd836435badfe7ebe3e66e243ea491bb974e4f1c9d5c3"
+  },
+  {
+    "path": "reproductions/clip_svd/common.py",
+    "source": "experiments/clip_svd_lfa_20261108/tools/svd_common.py",
+    "original_sha256": "5fb3dec93a4c53957b86a032083a4bd92a3b3af9085bb7f7b8f3bf3080aefd65",
+    "packaged_sha256": "c7381598389dc00b990906fcf6ad005c7f86a903e1707cf1672056bdae990920"
+  },
+  {
+    "path": "reproductions/clip_svd/train_svd.py",
+    "source": "experiments/clip_svd_lfa_20261108/tools/train_svd.py",
+    "original_sha256": "7599a8be399ca821285f72c54b1b98a201ca4d2f34560ab685c74e033571978d",
+    "packaged_sha256": "2e7e616324486ca9f3bcd22bfbccd8c02d50c8e276166542a4e1c3b3689859df"
+  },
+  {
+    "path": "reproductions/clip_svd/train_svd_lfa.py",
+    "source": "experiments/clip_svd_lfa_20261108/tools/train_svd_lfa.py",
+    "original_sha256": "5dd26a007fce21b333acfedf586ef16e5f3fb966b841ac0c4e8aa38f0140b99b",
+    "packaged_sha256": "779d4bc71803d4c457b0f3ba21207b1a8b74063356a7bb88c618fb3c210e36bd"
+  },
+  {
+    "path": "reproductions/clip_svd/verify_svd.py",
+    "source": "experiments/clip_svd_lfa_20261108/tools/verify_svd.py",
+    "original_sha256": "ed03f7cdc9510ea70a7ffb1f2ce2f7d875b346691438e2127b80732b6992f0f2",
+    "packaged_sha256": "b9394807e3a762400867c63ba6bae36a39d61749896d34db209f6fd7be46ddb4"
+  }
+]

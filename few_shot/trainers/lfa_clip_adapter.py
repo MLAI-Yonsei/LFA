@@ -15,6 +15,7 @@ from clip import clip
 from clip.model import LayerNorm
 from clip.simple_tokenizer import SimpleTokenizer as _Tokenizer
 from trainers.imagenet_templates import IMAGENET_TEMPLATES, IMAGENET_TEMPLATES_SELECT
+from trainers.class_chunks import class_attention
 
 CUSTOM_TEMPLATES = {
     "OxfordPets": "a photo of a {}, a type of pet.", 
@@ -78,12 +79,8 @@ def load_pretrained_model(cfg, model_name):
     avai_trainers = TRAINER_REGISTRY.registered_names()
     check_availability(model_name, avai_trainers)
     model = TRAINER_REGISTRY.get(model_name)(cfg)
-    _dataset = CUSTOM_DATASETS[cfg.DATASET.NAME]
-    model.load_model(
-        f"/path/to/output_dir/{CUSTOM_DATASETS[cfg.DATASET.NAME]}/CLIP_Adapter/mom_lr35e-3_B4_ep40_16shots/seed1",
-        epoch=40) # NOTE!!!
-    # print(model, model.model)
-    # model.load_model(cfg.MODEL_DIR, epoch=cfg.LOAD_EPOCH)
+    model.load_model(cfg.TRAINER.LFA.BASE_MODEL_DIR,
+                     epoch=cfg.TRAINER.LFA.BASE_EPOCH)
     print('='*20+"Loaded Model!")
     return model.model
     
@@ -280,31 +277,13 @@ class CustomCLIP(nn.Module):
         x = self.adapter(image_features.type(torch.float32))
         image_features = ratio * x + (1 - ratio) * image_features
         
-        # encoder_text
-        text_features_cross = []
-        text_features_self = []
-        for t in self.text_features:                            # n_class, 12, n_prompt, 512
-            t = t.type(torch.float32).to(self.device)
-            t = self.dropout(t)
-            # encoder_text : cross-attention
-            text_features_cross.append(
-                self.text_encoder.cross_attention(
-                    t, 
-                    image_Q.type(torch.float32).to(self.device)
-                )                                               # batch_size, n_prompt, 512
-            )
-            # encoder_text : self-attention
-            text_features_self.append(
-                self.text_encoder.self_attention(t)             # n_prompt, 512
-            )
+        # Existing attention, batched over independent class/template axes.
+        text_features_cross, text_features_self = class_attention(self, image_Q)
 
-        # encoder_text : cross-attention
-        text_features_cross = torch.stack(text_features_cross).mean(2)      # n_class, batch_size, 512
         text_features_cross = text_features_cross / text_features_cross.norm(dim=-1, keepdim=True)
         text_features_cross = text_features_cross.permute(1, 2, 0)          # batch_size, 512, n_class
 
         # encoder_text : self-attention
-        text_features_self = torch.stack(text_features_self).mean(1)      # n_class, 512
         text_features_self = text_features_self / text_features_self.norm(dim=-1, keepdim=True)
 
         image_features = image_features / image_features.norm(dim=-1, keepdim=True)

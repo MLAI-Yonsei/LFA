@@ -27,7 +27,7 @@ else
     --dataset-config-file configs/datasets/${DATASET}.yaml \
     --config-file configs/trainers/${TRAINER}/${CFG}.yaml \
     --output-dir ${DIR} \
-    --model-dir /data4/kchanwo/clipall/clipall/output/imagenet/${TRAINER}/${CFG}_${SHOTS}shots/seed${SEED} \
+    --model-dir /path/to/output/imagenet/${TRAINER}/${CFG}_${SHOTS}shots/seed${SEED} \
     --load-epoch 2 \
     --eval-only
 fi

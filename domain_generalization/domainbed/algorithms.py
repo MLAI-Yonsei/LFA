@@ -107,7 +107,10 @@ class LowRankLinear(nn.Module):
         self.rank = rank
         self.input_dim = input_dim
         self.output_dim = output_dim
-        self.origin = nn.Parameter(origin.clone().detach()) or nn.Parameter(torch.randn(input_dim, output_dim))
+        if origin is not None:
+            self.origin = nn.Parameter(origin.clone().detach())
+        else:
+            self.origin = nn.Parameter(torch.randn(input_dim, output_dim))
         self.down = None
         self.up = None
         self.scaling = None
@@ -245,7 +248,7 @@ class CLIP_LFA(nn.Module):
 
     def encode_image(self, images, feature_paths=None):
         ### output: [n_layer, batch_size, d_model]
-        if feature_paths != None:
+        if feature_paths is not None and self.hparams.get("feature_store_dir"):
             list_image_features = []
             for image, feature_path in zip(images, feature_paths):
                 try:
@@ -309,7 +312,7 @@ class CLIP_LFA(nn.Module):
         ]
         text_features_cross = [
             text_features_cross[i] / text_features_cross[i].norm(dim=-1, keepdim=True)
-            for i in range(3)
+            for i in range(len(minibatches))
         ]
         # text : self-attention     # 7, 512
         text_features_self = self.text_self_attention(text_layer_features)
@@ -331,16 +334,16 @@ class CLIP_LFA(nn.Module):
             * torch.einsum(
                 "ab,abc->ac", image_features[i], text_features_cross[i].permute(0, 2, 1)
             )
-            for i in range(3)
+            for i in range(len(minibatches))
         ]
         # self-attention
         logits_self = [
-            logit_scale * image_features[i] @ text_features_self.t() for i in range(3)
+            logit_scale * image_features[i] @ text_features_self.t() for i in range(len(minibatches))
         ]
 
         logits = [
             self.beta * logits_cross[i] + (1 - self.beta) * logits_self[i]
-            for i in range(3)
+            for i in range(len(minibatches))
         ]
 
         logits = torch.cat(logits)
@@ -425,8 +428,12 @@ class CLIP_QLoRA(Algorithm):
                 f"trainable params: {trainable_params} || all params: {all_param} || trainable%: {100 * trainable_params / all_param}"
             )
 
-        self.clip_model = CLIPModel.from_pretrained("openai/clip-vit-base-patch16", quantization_config=bnb_config)
-        self.processor = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch16")
+        model_name = hparams.get("qlora_model", "openai/clip-vit-base-patch16")
+        model_options = {"quantization_config": bnb_config}
+        if hparams.get("qlora_attention"):
+            model_options["attn_implementation"] = hparams["qlora_attention"]
+        self.clip_model = CLIPModel.from_pretrained(model_name, **model_options)
+        self.processor = CLIPProcessor.from_pretrained(model_name)
 
         # The hyperparameters of LoraConfig reference CLIP-LoRA, https://github.com/MaxZanella/CLIP-LoRA
         config = LoraConfig(
@@ -510,7 +517,8 @@ class CLIP_QLoRA_LFA(nn.Module):
     def __init__(self, input_shape, num_classes, num_domains, hparams):
         super(CLIP_QLoRA_LFA, self).__init__()
         
-        assert (hparams['feature_store_dir'] == None, "feature store is now disabled, it will be enabled in the future.")
+        if hparams.get("feature_store_dir") is not None:
+            raise ValueError("CLIP_QLoRA_LFA does not support a feature store")
 
         # Set Variables
         self.hparams = hparams
@@ -524,7 +532,7 @@ class CLIP_QLoRA_LFA(nn.Module):
         self.scaler = np.sqrt(output_dim)
 
         # Load CLIP model (will be deprecated)
-        self._clip_model = clip.load("ViT-B/16")[0].float()
+        self._clip_model = clip.load(hparams.get("clip_backbone", "ViT-B/16"))[0].float()
         self.vision_projection = self._clip_model.visual.proj.detach()
         self.text_projection = self._clip_model.text_projection.detach()
         self.logit_scale = self._clip_model.logit_scale.detach()
@@ -543,8 +551,12 @@ class CLIP_QLoRA_LFA(nn.Module):
             bnb_4bit_use_double_quant=True,
             bnb_4bit_compute_dtype=torch.bfloat16,
         )
-        self.clip_model = CLIPModel.from_pretrained("openai/clip-vit-base-patch16", quantization_config=bnb_config)
-        self.processor = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch16")
+        model_name = hparams.get("qlora_model", "openai/clip-vit-base-patch16")
+        model_options = {"quantization_config": bnb_config}
+        if hparams.get("qlora_attention"):
+            model_options["attn_implementation"] = hparams["qlora_attention"]
+        self.clip_model = CLIPModel.from_pretrained(model_name, **model_options)
+        self.processor = CLIPProcessor.from_pretrained(model_name)
         config = LoraConfig(
             r=4,
             lora_alpha=4,
@@ -555,9 +567,14 @@ class CLIP_QLoRA_LFA(nn.Module):
         self.clip_model = get_peft_model(self.clip_model, config)
         
         # NOTE: Load Pretrained CLIP-QLoRA Model
-        if hparams["load_pretrained"] == 1:
-            load_data = torch.load(PRTRAINED_QLoRA_PATH[hparams["dataset"]][hparams["test_envs"][0]])
+        checkpoint = hparams.get("qlora_checkpoint")
+        if checkpoint is None and hparams.get("load_pretrained") == 1:
+            checkpoint = PRTRAINED_QLoRA_PATH[hparams["dataset"]][hparams["test_envs"][0]]
+        if checkpoint:
+            load_data = torch.load(checkpoint, map_location="cpu")
             missing_keys, unexpected_keys = self.load_state_dict(load_data['model_dict'], strict=False)
+            if any(".lora_" in name for name in (*missing_keys, *unexpected_keys)):
+                raise ValueError(f"QLoRA adapter parameters do not match {checkpoint}")
             print(f"Pretrained Model Loaded: {hparams['dataset']}, {[hparams['test_envs'][0]]}")
             
         # Freeze CLIP Model
@@ -573,14 +590,16 @@ class CLIP_QLoRA_LFA(nn.Module):
         self.textual_feature_buffer = []
 
         def visual_feature_extractor_hook(module, input, output):
-            self.visual_feature_buffer.append(output[0].detach())
+            hidden = output[0] if isinstance(output, (tuple, list)) else output
+            self.visual_feature_buffer.append(hidden.detach())
 
         for name, module in self.clip_model.base_model.model.vision_model.encoder.named_modules():
             if len(name.split('.')) == 2:   #name.endswith("self_attn"):
                 module.register_forward_hook(visual_feature_extractor_hook)
 
         def textual_feature_extractor_hook(module, input, output):
-            self.textual_feature_buffer.append(output[0].detach())
+            hidden = output[0] if isinstance(output, (tuple, list)) else output
+            self.textual_feature_buffer.append(hidden.detach())
 
         for name, module in self.clip_model.base_model.model.text_model.encoder.named_modules():
             if len(name.split('.')) == 2:   #name.endswith("self_attn"):
@@ -640,16 +659,14 @@ class CLIP_QLoRA_LFA(nn.Module):
         self.max_memory_allocated = torch.cuda.max_memory_allocated()
         print(f"Max Memory Allocated: {self.max_memory_allocated}")
 
-    # def encode_text(self, tokenized_text):
     def encode_text(self):
-        assert self.textual_feature_buffer is None, "textual_feature_buffer is not None"
-        text_features = torch.stack(
-            self.textual_feature_buffer
-        )  # n_layer, 77, n_cls, 512
+        if not self.textual_feature_buffer:
+            raise RuntimeError("CLIP did not produce text layer features")
+        text_features = torch.stack(self.textual_feature_buffer)  # n_layer, n_cls, 77, 512
         text_features = self._clip_model.ln_final(text_features).type(self.dtype)
         text_features = text_features[
-            :,  # 12, n_cls, 512
-            torch.arange(text_features.shape[1]),
+            :,
+            torch.arange(text_features.shape[1], device=text_features.device),
             self.tokenized_text.argmax(-1),
         ]  # n_layer, n_cls, d_model
         return text_features
@@ -681,7 +698,8 @@ class CLIP_QLoRA_LFA(nn.Module):
         return attn_value
 
     def encode_image(self):
-        assert self.visual_feature_buffer is None, "visual_feature_buffer is not None"
+        if not self.visual_feature_buffer:
+            raise RuntimeError("CLIP did not produce image layer features")
         image_features = torch.stack(self.visual_feature_buffer)
         image_features = self._clip_model.visual.ln_post(image_features[:, :, 0, :])
         return image_features

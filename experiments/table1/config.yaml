@@ -1,0 +1,7 @@
+datasets: [VLCS, PACS, OfficeHome, TerraIncognita, DomainNet]
+algorithms: [CLIP_LFA, DPLCLIP, CLIP_QLoRA, CLIP_QLoRA_LFA]
+trial_seeds: [0, 1, 2]
+hparams_seeds: [1, 2, 3, 4, 5]
+holdout_fraction: 0.2
+search_steps: 3001
+final_steps: 5001

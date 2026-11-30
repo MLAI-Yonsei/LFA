@@ -1,0 +1,34 @@
+{
+  "scope": "Packaging verification only; full historical benchmark not retrained",
+  "structural": {
+    "all_30_support_and_test_manifests_identical": true,
+    "critical_functions_ast_identical": 15,
+    "original_lfa_model_unchanged": true
+  },
+  "prolip": {
+    "all_eight_initial_heads_bitwise_historical": true,
+    "shared_vs_independent_native_update_bitwise_equal": true,
+    "group_checkpoint_restore_exact": true
+  },
+  "svd": {
+    "state": "passed",
+    "official_public_training_loop_two_updates_bitwise": true,
+    "maximum_singular_value_parameter_error": 0.0,
+    "resume_next_update_bitwise": true,
+    "partial_epoch_replay_image_and_order_bitwise": true,
+    "trainable_parameters": 92160
+  },
+  "svd_lfa": {
+    "state": "passed",
+    "source_final_text_and_visual_layer_capture_exact": true,
+    "official_complete_evaluation_function_logits_bitwise": true,
+    "source_logits_bypass_bitwise": true,
+    "shared_vs_independent_head_updates_bitwise": true,
+    "maximum_head_parameter_error": 0.0,
+    "frozen_source_immutable": true,
+    "full_text_layers": 12,
+    "control_text_layers": 1,
+    "both_visual_layers": 12,
+    "lfa_trainable_parameters": 2490368
+  }
+}

@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Generated experiment artifacts and machine-local credentials.
+/work/
+/data/
+/datasets/
+/features/
+/checkpoints/
+/outputs/
+/output/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.log
+.env
+.env.*
+*.pem
+*.key

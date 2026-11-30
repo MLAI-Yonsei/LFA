@@ -1,3 +1,4 @@
+import os
 import os.path as osp
 import numpy as np
 
@@ -15,6 +16,7 @@ from clip import clip
 from clip.model import LayerNorm
 from clip.simple_tokenizer import SimpleTokenizer as _Tokenizer
 from trainers.imagenet_templates import IMAGENET_TEMPLATES, IMAGENET_TEMPLATES_SELECT
+from trainers.class_chunks import class_attention
 
 CUSTOM_TEMPLATES = {
     "OxfordPets": "a photo of a {}, a type of pet.", 
@@ -35,6 +37,22 @@ CUSTOM_TEMPLATES = {
 }
 
 _tokenizer = _Tokenizer()
+
+# Ablation switch for the layer-access controls (empty = full LFA).
+LFA_ABL = os.environ.get('LFA_ABL', '')
+assert LFA_ABL in ('', 'visual_last', 'text_last', 'beta1', 'const_q', 'last_only',
+                   'text_uniform', 'text_static'), LFA_ABL
+# Ablation (text_uniform / text_static): in both text branches (self, cross) the softmax
+# attention over text layers is replaced by input/prompt-independent weights:
+#   text_uniform: constant 1/L (no learning; Q/K of the text branches unused)
+#   text_static : softmax(w_branch), w_self/w_cross learnable, length L, zeros init
+TEXT_FIXED_W = LFA_ABL in ('text_uniform', 'text_static')
+print(f'LFA_ABL={LFA_ABL!r}')
+# Prompt-wording switch (empty = exact original
+# dataset template). 'bare' = class name only, "{class}." (non-ImageNet only).
+LFA_PROMPT = os.environ.get('LFA_PROMPT', '')
+assert LFA_PROMPT in ('', 'bare'), LFA_PROMPT
+print(f'LFA_PROMPT={LFA_PROMPT!r}')
 
 def load_clip_to_cpu(cfg):
     backbone_name = cfg.MODEL.BACKBONE.NAME
@@ -80,7 +98,21 @@ class TextEncoder(nn.Module):
         self.softmax_cross = nn.Softmax(dim=2)
         self.softmax_self = nn.Softmax(dim=1)
         self.scaler = np.sqrt(output_dim)
-        
+        if LFA_ABL == 'text_static':
+            # Registered here (before build_optimizer) so model.parameters()
+            # includes them; zeros = uniform start. No RNG is consumed.
+            n_layer = clip_model.transformer.layers
+            self.w_self = nn.Parameter(torch.zeros(n_layer))
+            self.w_cross = nn.Parameter(torch.zeros(n_layer))
+
+    def fixed_layer_weights(self, branch, n_layer, device):
+        # (n_layer,) float32 layer weights, independent of image and prompt.
+        if LFA_ABL == 'text_uniform':
+            return torch.full((n_layer,), 1.0 / n_layer, dtype=torch.float32, device=device)
+        w = self.w_self if branch == 'self' else self.w_cross
+        assert w.shape[0] == n_layer, (w.shape, n_layer)
+        return torch.softmax(w.float(), dim=0)
+
     def forward(self, tokenized_text):
         out_list = []
         x = self.token_embedding(tokenized_text).type(self.dtype)
@@ -99,6 +131,12 @@ class TextEncoder(nn.Module):
     def cross_attention(self, text_features, image_Q):
         # n_layer, n_prompt, width
         x = text_features.permute(1, 0, 2)  # n_prompt, n_layer, width
+        if TEXT_FIXED_W:
+            n_prompt, n_layer = x.shape[0], x.shape[1]
+            attn_prob = self.fixed_layer_weights('cross', n_layer, x.device).view(
+                1, 1, n_layer).expand(image_Q.shape[0], n_prompt, n_layer)   # batch_size, n_prompt, n_layer
+            V = self.V_cross(x)                                               # n_prompt, n_layer, d_model
+            return torch.einsum('abc,bcd->abd', attn_prob, V)                 # batch_size, n_prompt, d_model
         Q = image_Q                  # batch_size, d_model
         # print(f"LOG::text_Q.shape: {Q.shape}")
         K = self.K_cross(x).permute(0, 2, 1)      # n_prompt, d_model, n_layer 
@@ -112,6 +150,12 @@ class TextEncoder(nn.Module):
     
     def self_attention(self, text_features):
         x = text_features.permute(1, 0, 2)      # n_prompt, n_layer, width
+        if TEXT_FIXED_W:
+            n_prompt, n_layer = x.shape[0], x.shape[1]
+            attn_prob = self.fixed_layer_weights('self', n_layer, x.device).view(
+                1, n_layer).expand(n_prompt, n_layer)                         # n_prompt, n_layer
+            V = self.V_self(x)                                                # n_prompt, n_layer, d_model
+            return torch.einsum('ab,abc->ac', attn_prob, V)                   # n_prompt, d_model
         Q = self.Q_self(x)[:,-1,:].squeeze(1)        # n_prompt, 1, d_model -> batch_size, d_model
         # print(f"LOG::image_Q.shape: {Q.shape}")
         K = self.K_self(x).permute(0, 2, 1)          # n_prompt, d_model, n_layer
@@ -194,7 +238,12 @@ class CustomCLIP(nn.Module):
         else:
             TEMPLATES = []
         TEMPLATES += [CUSTOM_TEMPLATES[dataset]]
-        
+        if LFA_PROMPT == 'bare':
+            assert dataset != "ImageNet", dataset
+            TEMPLATES = ['{}.']
+        print(f'LFA_PROMPT={LFA_PROMPT!r} TEMPLATES={TEMPLATES!r}')
+        print('first prompts:', [t.format(c.replace("_", " ")) for c in classnames[:5] for t in TEMPLATES[-1:]])
+
         print("="*50)
         print('Set self.clip_model.parameters.reguires_grad = False!')
         for name, param in clip_model.named_parameters():
@@ -223,9 +272,17 @@ class CustomCLIP(nn.Module):
                 ]   # n_layer, n_prompt, d_model
                 self.text_features.append(text_features)
         self.text_features = torch.stack(self.text_features)   # n_class, 12, n_prompt, 512
+        if LFA_ABL in ('text_last', 'last_only'):
+            self.text_features = self.text_features[:, -1:]    # n_class, 1, n_prompt, 512
         
         # self.beta = nn.Parameter(torch.rand(1))
         self.beta = 0.9
+        if LFA_ABL == 'beta1':
+            self.beta = 1.0
+        if LFA_ABL == 'const_q':
+            # Trainable constant cross-attention query; initialised from the
+            # mean image query of the first training batch.
+            self.const_q = nn.Parameter(torch.zeros(OUTPUT_DIM))
 
         print("="*50)
         for name, p in self.named_parameters():
@@ -238,33 +295,23 @@ class CustomCLIP(nn.Module):
         # encoder_image
         x = self.image_encoder(image)                           # 12, batch_size, 768
         x = self.dropout(x)
+        if LFA_ABL in ('visual_last', 'last_only'):
+            x = x[-1:]                                          # 1, batch_size, 768
         image_features, image_Q = self.image_encoder.self_attention(x)   # batch_size, 512
         
-        # encoder_text
-        text_features_cross = []
-        text_features_self = []
-        for t in self.text_features:                            # n_class, 12, n_prompt, 512
-            t = t.type(torch.float32).to(self.device)
-            t = self.dropout(t)
-            # encoder_text : cross-attention
-            text_features_cross.append(
-                self.text_encoder.cross_attention(
-                    t, 
-                    image_Q.type(torch.float32).to(self.device)
-                )                                               # batch_size, n_prompt, 512
-            )
-            # encoder_text : self-attention
-            text_features_self.append(
-                self.text_encoder.self_attention(t)             # n_prompt, 512
-            )
+        if LFA_ABL == 'const_q':
+            if self.training and bool((self.const_q == 0).all()):
+                with torch.no_grad():
+                    self.const_q.copy_(image_Q.detach().mean(0))
+            image_Q = self.const_q.unsqueeze(0).expand(image_Q.shape[0], -1)
 
-        # encoder_text : cross-attention
-        text_features_cross = torch.stack(text_features_cross).mean(2)      # n_class, batch_size, 512
+        # Existing attention, batched over independent class/template axes.
+        text_features_cross, text_features_self = class_attention(self, image_Q)
+
         text_features_cross = text_features_cross / text_features_cross.norm(dim=-1, keepdim=True)
         text_features_cross = text_features_cross.permute(1, 2, 0)          # batch_size, 512, n_class
 
         # encoder_text : self-attention
-        text_features_self = torch.stack(text_features_self).mean(1)      # n_class, 512
         text_features_self = text_features_self / text_features_self.norm(dim=-1, keepdim=True)
 
         image_features = image_features / image_features.norm(dim=-1, keepdim=True)

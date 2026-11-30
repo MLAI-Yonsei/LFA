@@ -2,7 +2,7 @@ import hashlib
 import os
 import urllib
 import warnings
-from typing import Union, List
+from typing import Union, List, Optional
 
 import torch
 from PIL import Image
@@ -36,7 +36,9 @@ _MODELS = {
 }
 
 
-def _download(url: str, root: str = os.path.expanduser("~/.cache/clip")):
+def _download(url: str, root: Optional[str] = None):
+    if root is None:
+        root = os.path.expanduser(os.environ.get("LFA_CLIP_CACHE_DIR", "~/.cache/clip"))
     os.makedirs(root, exist_ok=True)
     filename = os.path.basename(url)
 

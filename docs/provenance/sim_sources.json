@@ -1,0 +1,8 @@
+{
+  "head_sha256": "c962d413147c1f57469bf1342d09f546069218a77a707c2dbf64e81b88b52e1c",
+  "head_origin": "sim_lfa/head.py",
+  "text_last_origin": "sim_lfa/text_last.py",
+  "native_encoders_origin": "few_shot/trainers/lfa.py: TextEncoder and ImageEncoder",
+  "sim_upstream": "https://github.com/MaxZanella/vocabulary-free-FSL",
+  "sim_commit": "46b253fd8c110689948e201b4ef8590d201df1d9"
+}

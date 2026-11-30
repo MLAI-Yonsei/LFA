@@ -1,0 +1,333 @@
+{
+  "state": "complete",
+  "definition": "Start from the saved ProLIP visual projector. Copy its transpose into native LFA image_encoder.V.weight in place before any stage-two update. Train all original LFA Q/K/V heads with the original LFA objective and schedule. Frozen CLIP backbone and original text projection initialization. This is sequential initialization, not score ensembling or frozen-image Text-LFA.",
+  "models": 240,
+  "groups": 30,
+  "aggregation": "Within each dataset/seed/variant, arithmetic mean over the same four prespecified ProLIP source learning rates. Then mean over the three support seeds; then unweighted mean over the ten datasets. No best-learning-rate or best-variant selection.",
+  "rows": [
+    {
+      "dataset": "caltech101",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 96.10547667342799,
+          "full": 95.64908722109534,
+          "text_last": 95.74036511156186
+        },
+        {
+          "seed": 2,
+          "prolip": 96.08519269776876,
+          "full": 96.01419878296147,
+          "text_last": 96.03448275862068
+        },
+        {
+          "seed": 3,
+          "prolip": 96.02434077079108,
+          "full": 96.09533468559837,
+          "text_last": 95.97363083164299
+        }
+      ],
+      "prolip_mean": 96.07167004732928,
+      "prolip_plus_lfa_mean": 95.91954022988507,
+      "prolip_plus_lfa_seed_sd": 0.23770650211286934,
+      "prolip_plus_text_last_mean": 95.91615956727519,
+      "prolip_plus_text_last_seed_sd": 0.1552530426396903,
+      "gain_over_prolip_pp": -0.15212981744421464,
+      "gain_over_text_last_pp": 0.003380662609885121,
+      "paired_gain_over_prolip_seed_sd": 0.2728929826992531,
+      "paired_gain_over_text_last_seed_sd": 0.10844499616189683
+    },
+    {
+      "dataset": "oxford_pets",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 92.79095121286454,
+          "full": 91.16925592804577,
+          "text_last": 91.7552466612156
+        },
+        {
+          "seed": 2,
+          "prolip": 92.11638048514581,
+          "full": 91.44180975742711,
+          "text_last": 91.55083128917963
+        },
+        {
+          "seed": 3,
+          "prolip": 92.96811120196239,
+          "full": 91.89152357590623,
+          "text_last": 91.8233851185609
+        }
+      ],
+      "prolip_mean": 92.62514763332426,
+      "prolip_plus_lfa_mean": 91.50086308712638,
+      "prolip_plus_lfa_seed_sd": 0.36473704308432764,
+      "prolip_plus_text_last_mean": 91.70982102298537,
+      "prolip_plus_text_last_seed_sd": 0.14184150991182734,
+      "gain_over_prolip_pp": -1.124284546197875,
+      "gain_over_text_last_pp": -0.20895793585900435,
+      "paired_gain_over_prolip_seed_sd": 0.47536036730963843,
+      "paired_gain_over_text_last_seed_sd": 0.3383219075382238
+    },
+    {
+      "dataset": "stanford_cars",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 81.07200596940679,
+          "full": 83.58102226091282,
+          "text_last": 83.02139037433156
+        },
+        {
+          "seed": 2,
+          "prolip": 80.07710483770676,
+          "full": 83.01206317622186,
+          "text_last": 82.14152468598434
+        },
+        {
+          "seed": 3,
+          "prolip": 80.79840815818928,
+          "full": 83.40380549682875,
+          "text_last": 82.92190026116155
+        }
+      ],
+      "prolip_mean": 80.64917298843427,
+      "prolip_plus_lfa_mean": 83.33229697798781,
+      "prolip_plus_lfa_seed_sd": 0.29114208080113185,
+      "prolip_plus_text_last_mean": 82.69493844049248,
+      "prolip_plus_text_last_seed_sd": 0.4818450564380086,
+      "gain_over_prolip_pp": 2.683123989553536,
+      "gain_over_text_last_pp": 0.637358537495326,
+      "paired_gain_over_prolip_seed_sd": 0.22335561566548273,
+      "paired_gain_over_text_last_seed_sd": 0.20564538856054704
+    },
+    {
+      "dataset": "oxford_flowers",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 96.55907429963459,
+          "full": 98.15265935850587,
+          "text_last": 98.14250913520098
+        },
+        {
+          "seed": 2,
+          "prolip": 96.59967519285425,
+          "full": 97.63499796995534,
+          "text_last": 97.58424685343078
+        },
+        {
+          "seed": 3,
+          "prolip": 96.61997563946406,
+          "full": 97.8380024360536,
+          "text_last": 97.86845310596833
+        }
+      ],
+      "prolip_mean": 96.59290837731764,
+      "prolip_plus_lfa_mean": 97.87521992150494,
+      "prolip_plus_lfa_seed_sd": 0.2608297993261268,
+      "prolip_plus_text_last_mean": 97.86506969820003,
+      "prolip_plus_text_last_seed_sd": 0.2791465195876741,
+      "gain_over_prolip_pp": 1.2823115441873039,
+      "gain_over_text_last_pp": 0.01015022330490467,
+      "paired_gain_over_prolip_seed_sd": 0.28462886429892853,
+      "paired_gain_over_text_last_seed_sd": 0.04060089321964
+    },
+    {
+      "dataset": "food101",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 86.73762376237624,
+          "full": 84.74257425742574,
+          "text_last": 85.11468646864687
+        },
+        {
+          "seed": 2,
+          "prolip": 86.82260726072607,
+          "full": 85.07178217821783,
+          "text_last": 85.35643564356435
+        },
+        {
+          "seed": 3,
+          "prolip": 86.87788778877888,
+          "full": 85.16419141914191,
+          "text_last": 85.49257425742574
+        }
+      ],
+      "prolip_mean": 86.81270627062706,
+      "prolip_plus_lfa_mean": 84.99284928492848,
+      "prolip_plus_lfa_seed_sd": 0.22161466331375487,
+      "prolip_plus_text_last_mean": 85.32123212321233,
+      "prolip_plus_text_last_seed_sd": 0.1913877245565385,
+      "gain_over_prolip_pp": -1.819856985698569,
+      "gain_over_text_last_pp": -0.3283828382838247,
+      "paired_gain_over_prolip_seed_sd": 0.15285270501776654,
+      "paired_gain_over_text_last_seed_sd": 0.043729372937299615
+    },
+    {
+      "dataset": "fgvc",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 45.71707170717072,
+          "full": 47.37473747374738,
+          "text_last": 46.59465946594659
+        },
+        {
+          "seed": 2,
+          "prolip": 43.399339933993396,
+          "full": 47.77977797779778,
+          "text_last": 46.7971797179718
+        },
+        {
+          "seed": 3,
+          "prolip": 45.68706870687069,
+          "full": 47.65226522652265,
+          "text_last": 46.98469846984699
+        }
+      ],
+      "prolip_mean": 44.934493449344934,
+      "prolip_plus_lfa_mean": 47.6022602260226,
+      "prolip_plus_lfa_seed_sd": 0.20709859375815992,
+      "prolip_plus_text_last_mean": 46.79217921792179,
+      "prolip_plus_text_last_seed_sd": 0.19506757775567488,
+      "gain_over_prolip_pp": 2.6677667766776687,
+      "gain_over_text_last_pp": 0.8100810081008092,
+      "paired_gain_over_prolip_seed_sd": 1.4911659676081772,
+      "paired_gain_over_text_last_seed_sd": 0.1596444393473793
+    },
+    {
+      "dataset": "sun397",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 75.92695214105794,
+          "full": 74.31989924433249,
+          "text_last": 75.30856423173803
+        },
+        {
+          "seed": 2,
+          "prolip": 75.76322418136021,
+          "full": 74.68387909319898,
+          "text_last": 75.09823677581863
+        },
+        {
+          "seed": 3,
+          "prolip": 75.72544080604534,
+          "full": 74.88161209068011,
+          "text_last": 75.34005037783375
+        }
+      ],
+      "prolip_mean": 75.80520570948784,
+      "prolip_plus_lfa_mean": 74.62846347607052,
+      "prolip_plus_lfa_seed_sd": 0.2849271808801001,
+      "prolip_plus_text_last_mean": 75.24895046179681,
+      "prolip_plus_text_last_seed_sd": 0.13146788849310365,
+      "gain_over_prolip_pp": -1.1767422334173052,
+      "gain_over_text_last_pp": -0.6204869857262784,
+      "paired_gain_over_prolip_seed_sd": 0.3908227740053884,
+      "paired_gain_over_text_last_seed_sd": 0.3196123520992618
+    },
+    {
+      "dataset": "dtd",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 72.38475177304964,
+          "full": 71.67553191489361,
+          "text_last": 72.20744680851064
+        },
+        {
+          "seed": 2,
+          "prolip": 72.57683215130024,
+          "full": 71.80851063829786,
+          "text_last": 73.41903073286052
+        },
+        {
+          "seed": 3,
+          "prolip": 72.13356973995272,
+          "full": 71.1436170212766,
+          "text_last": 71.63120567375887
+        }
+      ],
+      "prolip_mean": 72.3650512214342,
+      "prolip_plus_lfa_mean": 71.54255319148935,
+      "prolip_plus_lfa_seed_sd": 0.3518286317904977,
+      "prolip_plus_text_last_mean": 72.41922773837668,
+      "prolip_plus_text_last_seed_sd": 0.9125338252246581,
+      "gain_over_prolip_pp": -0.8224980299448438,
+      "gain_over_text_last_pp": -0.8766745468873202,
+      "paired_gain_over_prolip_seed_sd": 0.14800018913826105,
+      "paired_gain_over_text_last_seed_sd": 0.6359152221762527
+    },
+    {
+      "dataset": "eurosat",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 87.53395061728395,
+          "full": 87.18518518518519,
+          "text_last": 87.24382716049382
+        },
+        {
+          "seed": 2,
+          "prolip": 87.58333333333333,
+          "full": 87.19135802469135,
+          "text_last": 87.09259259259258
+        },
+        {
+          "seed": 3,
+          "prolip": 88.97222222222223,
+          "full": 88.72530864197532,
+          "text_last": 88.37345679012347
+        }
+      ],
+      "prolip_mean": 88.0298353909465,
+      "prolip_plus_lfa_mean": 87.70061728395062,
+      "prolip_plus_lfa_seed_sd": 0.8874141143765774,
+      "prolip_plus_text_last_mean": 87.56995884773663,
+      "prolip_plus_text_last_seed_sd": 0.6999461987874421,
+      "gain_over_prolip_pp": -0.3292181069958815,
+      "gain_over_text_last_pp": 0.13065843621399628,
+      "paired_gain_over_prolip_seed_sd": 0.07448019669851157,
+      "paired_gain_over_text_last_seed_sd": 0.2070970021942245
+    },
+    {
+      "dataset": "ucf101",
+      "per_seed_lr_averages": [
+        {
+          "seed": 1,
+          "prolip": 85.2233676975945,
+          "full": 84.44356330954268,
+          "text_last": 84.45678033306899
+        },
+        {
+          "seed": 2,
+          "prolip": 84.8731165741475,
+          "full": 85.16389109172614,
+          "text_last": 85.42162305048903
+        },
+        {
+          "seed": 3,
+          "prolip": 84.47660586835845,
+          "full": 84.2254824213587,
+          "text_last": 84.20565688606925
+        }
+      ],
+      "prolip_mean": 84.8576967133668,
+      "prolip_plus_lfa_mean": 84.61097894087584,
+      "prolip_plus_lfa_seed_sd": 0.49109439353978174,
+      "prolip_plus_text_last_mean": 84.69468675654242,
+      "prolip_plus_text_last_seed_sd": 0.6419447234777148,
+      "gain_over_prolip_pp": -0.24671777249097224,
+      "gain_over_text_last_pp": -0.08370781566658063,
+      "paired_gain_over_prolip_seed_sd": 0.5353030504033521,
+      "paired_gain_over_text_last_seed_sd": 0.15161218440012234
+    }
+  ],
+  "prolip_mean": 81.87438878016128,
+  "prolip_plus_lfa_mean": 81.97056426198415,
+  "prolip_plus_text_last_mean": 82.02322238745397,
+  "provenance": "Matched 16-shot evaluation across ten datasets, four learning rates, and three support seeds."
+}

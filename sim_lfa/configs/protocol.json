@@ -1,0 +1,15 @@
+{
+  "model": "ViT-B/16",
+  "epochs": 100,
+  "shots": 16,
+  "draws": 10,
+  "seed": 1,
+  "batch_size": 32,
+  "lr": 5e-06,
+  "optimizer": "Adam",
+  "beta": 0.9,
+  "dropout": 0.2,
+  "ridge_lambda": 0.1,
+  "original_support_available": false,
+  "with_refit_is_original_sim_recipe": false
+}

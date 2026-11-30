@@ -15,6 +15,7 @@ from clip import clip
 from clip.model import LayerNorm
 from clip.simple_tokenizer import SimpleTokenizer as _Tokenizer
 from trainers.imagenet_templates import IMAGENET_TEMPLATES, IMAGENET_TEMPLATES_SELECT
+from trainers.frozen_text import frozen_text_features
 
 CUSTOM_DATASETS = {
     "OxfordPets": "oxford_pets", 
@@ -60,17 +61,8 @@ def load_pretrained_model(cfg, model_name):
     avai_trainers = TRAINER_REGISTRY.registered_names()
     check_availability(model_name, avai_trainers)
     model = TRAINER_REGISTRY.get(model_name)(cfg)
-    _dataset = CUSTOM_DATASETS[cfg.DATASET.NAME]
-    if 'imagenet' in _dataset:
-        model.load_model(
-            f"/path/to/output_dir/imagenet/CoOp/vit_b16_16shots/nctx16_cscFalse_ctpend/seed1",
-            epoch=200) # NOTE!!!
-    else:
-        model.load_model(
-            f"/path/to/output_dir/{_dataset}/CoOp/vit_b16_16shots/nctx16_cscFalse_ctpend/seed1",
-            epoch=200) # NOTE!!!
-    # print(model, model.model)
-    # model.load_model(cfg.MODEL_DIR, epoch=cfg.LOAD_EPOCH)
+    model.load_model(cfg.TRAINER.LFA.BASE_MODEL_DIR,
+                     epoch=cfg.TRAINER.LFA.BASE_EPOCH)
     print('='*20+"Loaded Model!")
     return model.model
     
@@ -255,9 +247,7 @@ class CustomCLIP(nn.Module):
         image_features, image_Q = self.image_encoder.self_attention(x)  # batch_size, 512
         
         prompts = self.prompt_learner()
-        x = self.text_encoder(prompts)
-        x = x[:, torch.arange(x.shape[1]), tokenized_prompts.argmax(dim=-1)]
-        x = x.type(torch.float32).to(self.device)
+        x = frozen_text_features(self, prompts, tokenized_prompts)
         x = self.dropout(x)
 
         text_features_cross = self.text_encoder.cross_attention(

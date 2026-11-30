@@ -1,0 +1,7 @@
+# Install a mutually compatible torch/torchvision pair for your CUDA version first.
+numpy>=1.24
+Pillow>=9
+ftfy
+regex
+tqdm
+packaging

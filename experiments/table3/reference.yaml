@@ -1,0 +1,11 @@
+trainable_parameters: [655000, 2490000, 655000, 2490000, 4728000, 492000]
+PACS:
+  extraction_seconds: [25, 26, null, null, null, null]
+  cache_mib: [29, 351, null, null, null, null]
+  training_peak_mib: [27, 86, 1136, 1189, 1273, 8600]
+  training_seconds: [0.7, 4.3, 70, 72, 88, 61]
+DomainNet:
+  extraction_seconds: [1380, 1440, null, null, null, null]
+  cache_mib: [1740.8, 20582.4, null, null, null, null]
+  training_peak_mib: [29, 1273, 1174, 2186, 45514, 21469]
+  training_seconds: [0.9, 6.1, 117, 122, 591, 119]

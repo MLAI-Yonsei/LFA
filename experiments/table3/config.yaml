@@ -1,0 +1,15 @@
+datasets: [PACS, DomainNet]
+seeds: [0, 1, 2]
+methods: [DP_cached, LFA_cached, DP, LFA, DPLCLIP, QLoRA]
+steps: 300
+test_env: 0
+holdout_fraction: 0.2
+batch_per_domain: 32
+optimizer:
+  lr: 0.001
+  momentum: 0.1
+  weight_decay: 0.0
+feature_batch: 128
+feature_workers: 8
+train_workers_per_domain: 4
+retain_lfa_text_buffers: true

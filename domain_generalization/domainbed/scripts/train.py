@@ -81,6 +81,7 @@ if __name__ == "__main__":
     parser.add_argument("--skip_model_save", action="store_true")
     parser.add_argument("--save_model_every_checkpoint", action="store_true")
     parser.add_argument("--use_caption", action="store_true")
+    parser.add_argument("--dplclip_path", type=str, default=None)
     parser.add_argument("--feature_store_dir", type=str, default=None)
     parser.add_argument("--rank", type=int, default=None)
     parser.add_argument("--find_hparams", type=int, default=0)
@@ -334,8 +335,6 @@ if __name__ == "__main__":
     n_steps = args.steps or dataset.N_STEPS
     checkpoint_freq = args.checkpoint_freq or dataset.CHECKPOINT_FREQ
 
-    args.skip_model_save = False  # True
-
     def save_checkpoint(filename):
         if args.skip_model_save:
             return
@@ -344,7 +343,7 @@ if __name__ == "__main__":
             "model_input_shape": dataset.input_shape,
             "model_num_classes": dataset.num_classes,
             "model_num_domains": len(dataset) - len(args.test_envs),
-            "model_hparams": hparams,
+            "model_hparams": json.loads(json.dumps(hparams)),
             "model_dict": algorithm.cpu().state_dict(),
         }
         torch.save(save_dict, os.path.join(args.output_dir, filename))

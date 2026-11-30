@@ -32,7 +32,7 @@ import trainers.lpclip
 import trainers.coop
 # import trainers.cocoop
 import trainers.maple
-import trainers.clip_adapter
+from trainers.clip_adapter import register_clip_adapter
 
 
 def print_args(args, cfg):
@@ -122,6 +122,8 @@ def extend_cfg(cfg):
 
     # Config for LFA
     cfg.TRAINER.LFA = CN()
+    cfg.TRAINER.LFA.BASE_MODEL_DIR = ""
+    cfg.TRAINER.LFA.BASE_EPOCH = 0
     cfg.TRAINER.LFA.CTX_INIT = "a photo of a"  # initialization words
     cfg.TRAINER.LFA.PREC = "fp16"  # fp16, fp32, amp
         
@@ -160,6 +162,8 @@ def setup_cfg(args):
 
 def main(args):
     cfg = setup_cfg(args)
+    if cfg.TRAINER.NAME in ("CLIP_Adapter", "LFAonCLIP_Adapter"):
+        register_clip_adapter()
     if cfg.SEED >= 0:
         print("Setting fixed seed: {}".format(cfg.SEED))
         set_random_seed(cfg.SEED)
